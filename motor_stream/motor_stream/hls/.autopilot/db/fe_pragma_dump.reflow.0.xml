@@ -1,0 +1,38 @@
+<pragmas>
+<pragma file="" line="0" pragmaType="inline" parentfunction="af_range_ref<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>::af_range_ref(ap_fixed_base<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="write" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_keep_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<64>::ap_uint<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(af_range_ref<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="motor_to_stream.cpp" line="38" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="ia" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="39" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="ib" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="40" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="ic" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="41" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="va" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="42" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="vb" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="43" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="vc" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="44" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="ibus" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="45" pragmaType="interface" parentfunction="make_stream" mode="ap_none" port="vbus" name="" register="0"/>
+<pragma file="motor_to_stream.cpp" line="47" pragmaType="interface" parentfunction="make_stream" mode="axis" port="out_stream" register="1" register_mode="both" name="" depth="-1"/>
+<pragma file="motor_to_stream.cpp" line="48" pragmaType="interface" parentfunction="make_stream" mode="ap_ctrl_hs" port="return" name=""/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<32>::ap_uint<64, false>(ap_range_ref<64, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<1>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_data_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_last_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<1, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="523" pragmaType="inline" parentfunction="_ZN8ssdm_intILi1ELb0EEC2EDq1_j" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_range_ref<64, false>::ap_range_ref(ap_int_base<64, false>*, int, int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_strb_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<4, false>::ap_int_base(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="range" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<64, false>::ap_int_base<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0>(af_range_ref<64, 32, true, (ap_q_mode)5, (ap_o_mode)3, 0> const&)" off="0" region="0" recursive="0"/>
+<pragma file="C:/Xilinx/Vitis/2024.2/common/technology/autopilot\etc/ap_common.h" line="523" pragmaType="inline" parentfunction="_ZN8ssdm_intILi4ELb0EEC2EDq4_j" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_int_base<32, false>::ap_int_base<64, false>(ap_range_ref<64, false> const&)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="ap_uint<4>::ap_uint(int)" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_user_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="checkOverflowBaseC" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_id_ptr" off="0" region="0" recursive="0"/>
+<pragma file="" line="0" pragmaType="inline" parentfunction="get_dest_ptr" off="0" region="0" recursive="0"/>
+</pragmas>

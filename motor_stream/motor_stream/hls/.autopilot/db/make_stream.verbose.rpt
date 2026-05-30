@@ -1,0 +1,1050 @@
+
+
+================================================================
+== Vitis HLS Report for 'make_stream'
+================================================================
+* Date:           Mon May 25 08:30:24 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        motor_stream
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a200t-fbv484-2
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  50.00 ns|  1.096 ns|    13.50 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |       32|       32|  1.600 us|  1.600 us|   33|   33|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------+--------------+---------+---------+----------+----------+-----+-----+---------+
+        |                         |              |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+        |         Instance        |    Module    |   min   |   max   |    min   |    max   | min | max |   Type  |
+        +-------------------------+--------------+---------+---------+----------+----------+-----+-----+---------+
+        |grp_write_q32_32_fu_110  |write_q32_32  |        2|        2|  0.100 us|  0.100 us|    2|    2|       no|
+        +-------------------------+--------------+---------+---------+----------+----------+-----+-----+---------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+--------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |   LUT  | URAM|
++-----------------+---------+-----+--------+--------+-----+
+|DSP              |        -|    -|       -|       -|    -|
+|Expression       |        -|    -|       0|       2|    -|
+|FIFO             |        -|    -|       -|       -|    -|
+|Instance         |        -|    -|      35|      54|    -|
+|Memory           |        -|    -|       -|       -|    -|
+|Multiplexer      |        -|    -|       0|     181|    -|
+|Register         |        -|    -|     571|       -|    -|
++-----------------+---------+-----+--------+--------+-----+
+|Total            |        0|    0|     606|     237|    0|
++-----------------+---------+-----+--------+--------+-----+
+|Available        |      730|  740|  269200|  134600|    0|
++-----------------+---------+-----+--------+--------+-----+
+|Utilization (%)  |        0|    0|      ~0|      ~0|    0|
++-----------------+---------+-----+--------+--------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------+--------------+---------+----+----+----+-----+
+    |         Instance        |    Module    | BRAM_18K| DSP| FF | LUT| URAM|
+    +-------------------------+--------------+---------+----+----+----+-----+
+    |grp_write_q32_32_fu_110  |write_q32_32  |        0|   0|  35|  54|    0|
+    +-------------------------+--------------+---------+----+----+----+-----+
+    |Total                    |              |        0|   0|  35|  54|    0|
+    +-------------------------+--------------+---------+----+----+----+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |               Variable Name               | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |grp_write_q32_32_fu_110_out_stream_TREADY  |        or|   0|  0|   2|           1|           1|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+    |Total                                      |          |   0|  0|   2|           1|           1|
+    +-------------------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +--------------------------------------+----+-----------+-----+-----------+
+    |                 Name                 | LUT| Input Size| Bits| Total Bits|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |ap_NS_fsm                             |  86|         18|    1|         18|
+    |grp_write_q32_32_fu_110_last_value_r  |  13|          3|    1|          3|
+    |grp_write_q32_32_fu_110_value_r       |  37|          9|   64|        576|
+    |out_stream_TDATA_int_regslice         |   9|          2|   32|         64|
+    |out_stream_TKEEP_int_regslice         |   9|          2|    4|          8|
+    |out_stream_TLAST_int_regslice         |   9|          2|    1|          2|
+    |out_stream_TSTRB_int_regslice         |   9|          2|    4|          8|
+    |out_stream_TVALID_int_regslice        |   9|          2|    1|          2|
+    +--------------------------------------+----+-----------+-----+-----------+
+    |Total                                 | 181|         40|  108|        681|
+    +--------------------------------------+----+-----------+-----+-----------+
+
+    * Register: 
+    +--------------------------------------+----+----+-----+-----------+
+    |                 Name                 | FF | LUT| Bits| Const Bits|
+    +--------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                             |  17|   0|   17|          0|
+    |grp_write_q32_32_fu_110_ap_start_reg  |   1|   0|    1|          0|
+    |ia_read_reg_134                       |  64|   0|   64|          0|
+    |ib_read_reg_139                       |  64|   0|   64|          0|
+    |ibus_read_reg_164                     |  64|   0|   64|          0|
+    |ic_read_reg_144                       |  64|   0|   64|          0|
+    |out_stream_TDATA_reg                  |  32|   0|   32|          0|
+    |out_stream_TKEEP_reg                  |   4|   0|    4|          0|
+    |out_stream_TLAST_reg                  |   1|   0|    1|          0|
+    |out_stream_TSTRB_reg                  |   4|   0|    4|          0|
+    |va_read_reg_149                       |  64|   0|   64|          0|
+    |vb_read_reg_154                       |  64|   0|   64|          0|
+    |vbus_read_reg_169                     |  64|   0|   64|          0|
+    |vc_read_reg_159                       |  64|   0|   64|          0|
+    +--------------------------------------+----+----+-----+-----------+
+    |Total                                 | 571|   0|  571|          0|
+    +--------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------+-----+-----+------------+---------------------+--------------+
+|     RTL Ports     | Dir | Bits|  Protocol  |    Source Object    |    C Type    |
++-------------------+-----+-----+------------+---------------------+--------------+
+|ap_clk             |   in|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ap_rst_n           |   in|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ap_start           |   in|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ap_done            |  out|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ap_idle            |  out|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ap_ready           |  out|    1|  ap_ctrl_hs|          make_stream|  return value|
+|ia                 |   in|   64|     ap_none|                   ia|        scalar|
+|ib                 |   in|   64|     ap_none|                   ib|        scalar|
+|ic                 |   in|   64|     ap_none|                   ic|        scalar|
+|va                 |   in|   64|     ap_none|                   va|        scalar|
+|vb                 |   in|   64|     ap_none|                   vb|        scalar|
+|vc                 |   in|   64|     ap_none|                   vc|        scalar|
+|ibus               |   in|   64|     ap_none|                 ibus|        scalar|
+|vbus               |   in|   64|     ap_none|                 vbus|        scalar|
+|out_stream_TDATA   |  out|   32|        axis|  out_stream_V_data_V|       pointer|
+|out_stream_TVALID  |  out|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TREADY  |   in|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TLAST   |  out|    1|        axis|  out_stream_V_last_V|       pointer|
+|out_stream_TKEEP   |  out|    4|        axis|  out_stream_V_keep_V|       pointer|
+|out_stream_TSTRB   |  out|    4|        axis|  out_stream_V_strb_V|       pointer|
++-------------------+-----+-----+------------+---------------------+--------------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 2
+IsDatapathOnly: 2
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 17
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 13 
+13 --> 14 
+14 --> 15 
+15 --> 16 
+16 --> 17 
+17 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.09>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%ia_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %ia" [motor_to_stream.cpp:27]   --->   Operation 18 'read' 'ia_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [2/2] (1.09ns)   --->   "%call_ln59 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ia_read, i1 0" [motor_to_stream.cpp:59]   --->   Operation 19 'call' 'call_ln59' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 2 <SV = 1> <Delay = 1.09>
+ST_2 : Operation 20 [1/2] (1.09ns)   --->   "%call_ln59 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ia_read, i1 0" [motor_to_stream.cpp:59]   --->   Operation 20 'call' 'call_ln59' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 1.09>
+ST_3 : Operation 21 [1/1] (0.00ns)   --->   "%ib_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %ib" [motor_to_stream.cpp:27]   --->   Operation 21 'read' 'ib_read' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 22 [2/2] (1.09ns)   --->   "%call_ln60 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ib_read, i1 0" [motor_to_stream.cpp:60]   --->   Operation 22 'call' 'call_ln60' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 1.09>
+ST_4 : Operation 23 [1/2] (1.09ns)   --->   "%call_ln60 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ib_read, i1 0" [motor_to_stream.cpp:60]   --->   Operation 23 'call' 'call_ln60' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 1.09>
+ST_5 : Operation 24 [1/1] (0.00ns)   --->   "%ic_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %ic" [motor_to_stream.cpp:27]   --->   Operation 24 'read' 'ic_read' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 25 [2/2] (1.09ns)   --->   "%call_ln61 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ic_read, i1 0" [motor_to_stream.cpp:61]   --->   Operation 25 'call' 'call_ln61' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 6 <SV = 5> <Delay = 1.09>
+ST_6 : Operation 26 [1/2] (1.09ns)   --->   "%call_ln61 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ic_read, i1 0" [motor_to_stream.cpp:61]   --->   Operation 26 'call' 'call_ln61' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 7 <SV = 6> <Delay = 1.09>
+ST_7 : Operation 27 [1/1] (0.00ns)   --->   "%va_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %va" [motor_to_stream.cpp:27]   --->   Operation 27 'read' 'va_read' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 28 [2/2] (1.09ns)   --->   "%call_ln62 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %va_read, i1 0" [motor_to_stream.cpp:62]   --->   Operation 28 'call' 'call_ln62' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 8 <SV = 7> <Delay = 1.09>
+ST_8 : Operation 29 [1/2] (1.09ns)   --->   "%call_ln62 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %va_read, i1 0" [motor_to_stream.cpp:62]   --->   Operation 29 'call' 'call_ln62' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 9 <SV = 8> <Delay = 1.09>
+ST_9 : Operation 30 [1/1] (0.00ns)   --->   "%vb_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %vb" [motor_to_stream.cpp:27]   --->   Operation 30 'read' 'vb_read' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 31 [2/2] (1.09ns)   --->   "%call_ln63 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vb_read, i1 0" [motor_to_stream.cpp:63]   --->   Operation 31 'call' 'call_ln63' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 10 <SV = 9> <Delay = 1.09>
+ST_10 : Operation 32 [1/2] (1.09ns)   --->   "%call_ln63 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vb_read, i1 0" [motor_to_stream.cpp:63]   --->   Operation 32 'call' 'call_ln63' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 11 <SV = 10> <Delay = 1.09>
+ST_11 : Operation 33 [1/1] (0.00ns)   --->   "%vc_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %vc" [motor_to_stream.cpp:27]   --->   Operation 33 'read' 'vc_read' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 34 [2/2] (1.09ns)   --->   "%call_ln64 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vc_read, i1 0" [motor_to_stream.cpp:64]   --->   Operation 34 'call' 'call_ln64' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 12 <SV = 11> <Delay = 1.09>
+ST_12 : Operation 35 [1/2] (1.09ns)   --->   "%call_ln64 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vc_read, i1 0" [motor_to_stream.cpp:64]   --->   Operation 35 'call' 'call_ln64' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 13 <SV = 12> <Delay = 1.09>
+ST_13 : Operation 36 [1/1] (0.00ns)   --->   "%ibus_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %ibus" [motor_to_stream.cpp:27]   --->   Operation 36 'read' 'ibus_read' <Predicate = true> <Delay = 0.00>
+ST_13 : Operation 37 [2/2] (1.09ns)   --->   "%call_ln65 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ibus_read, i1 0" [motor_to_stream.cpp:65]   --->   Operation 37 'call' 'call_ln65' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 14 <SV = 13> <Delay = 1.09>
+ST_14 : Operation 38 [1/2] (1.09ns)   --->   "%call_ln65 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %ibus_read, i1 0" [motor_to_stream.cpp:65]   --->   Operation 38 'call' 'call_ln65' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 15 <SV = 14> <Delay = 1.09>
+ST_15 : Operation 39 [1/1] (0.00ns)   --->   "%vbus_read = read i64 @_ssdm_op_Read.ap_none.i64, i64 %vbus" [motor_to_stream.cpp:27]   --->   Operation 39 'read' 'vbus_read' <Predicate = true> <Delay = 0.00>
+ST_15 : Operation 40 [2/2] (1.09ns)   --->   "%call_ln66 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vbus_read, i1 1" [motor_to_stream.cpp:66]   --->   Operation 40 'call' 'call_ln66' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 16 <SV = 15> <Delay = 1.09>
+ST_16 : Operation 41 [1/2] (1.09ns)   --->   "%call_ln66 = call void @write_q32_32, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i64 %vbus_read, i1 1" [motor_to_stream.cpp:66]   --->   Operation 41 'call' 'call_ln66' <Predicate = true> <Delay = 1.09> <CoreType = "Generic">   --->   Generic Core
+
+State 17 <SV = 16> <Delay = 0.00>
+ST_17 : Operation 42 [1/1] (0.00ns)   --->   "%spectopmodule_ln26 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_4" [motor_to_stream.cpp:26]   --->   Operation 42 'spectopmodule' 'spectopmodule_ln26' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 43 [1/1] (0.00ns)   --->   "%specinterface_ln26 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_5, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0" [motor_to_stream.cpp:26]   --->   Operation 43 'specinterface' 'specinterface_ln26' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 44 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %ia"   --->   Operation 44 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 45 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ia, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 45 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 46 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %ib"   --->   Operation 46 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 47 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ib, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 47 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 48 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %ic"   --->   Operation 48 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 49 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ic, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 49 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 50 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %va"   --->   Operation 50 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 51 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %va, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 51 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 52 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %vb"   --->   Operation 52 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 53 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vb, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 53 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 54 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %vc"   --->   Operation 54 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 55 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vc, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 55 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 56 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %ibus"   --->   Operation 56 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 57 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %ibus, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 57 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 58 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %vbus"   --->   Operation 58 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 59 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %vbus, void @empty, i32 4294967295, i32 4294967295, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 59 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 60 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, void @empty_1, i32 1, i32 1, void @empty_2, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 60 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 61 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %out_stream_V_data_V"   --->   Operation 61 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 62 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %out_stream_V_keep_V"   --->   Operation 62 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 63 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i4 %out_stream_V_strb_V"   --->   Operation 63 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 64 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i1 %out_stream_V_last_V"   --->   Operation 64 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 65 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln67 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 0, i1 %out_stream_V_last_V, i1 0, i1 0, void @empty_3" [motor_to_stream.cpp:67]   --->   Operation 65 'specaxissidechannel' 'specaxissidechannel_ln67' <Predicate = true> <Delay = 0.00>
+ST_17 : Operation 66 [1/1] (0.00ns)   --->   "%ret_ln67 = ret" [motor_to_stream.cpp:67]   --->   Operation 66 'ret' 'ret_ln67' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+STG Binding: 
+---------------- STG Properties BEGIN ----------------
+- Is combinational: 0
+- Is one-state seq: 0
+- Is datapath-only: 0
+- Is pipelined: 0
+- Is top level: 1
+Port [ Return ] is wired: 1; IO mode=ap_ctrl_hs:ce=0
+Port [ ia]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ ib]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ ic]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ va]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ vb]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ vc]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ ibus]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ vbus]:  wired=1; compound=0; hidden=0; nouse=0; global=0; static=0; extern=0; dir=0; type=0; pingpong=0; private_global=0; IO mode=ap_none:ce=0
+Port [ out_stream_V_data_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ out_stream_V_keep_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ out_stream_V_strb_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+Port [ out_stream_V_last_V]:  wired=1; compound=1; hidden=0; nouse=0; global=0; static=0; extern=0; dir=1; type=0; pingpong=0; private_global=0; IO mode=axis:ce=0
+---------------- STG Properties END ------------------
+
+---------------- Datapath Model BEGIN ----------------
+
+<LifeTime>
+<method=bitvector/>
+ia_read                  (read               ) [ 001000000000000000]
+call_ln59                (call               ) [ 000000000000000000]
+ib_read                  (read               ) [ 000010000000000000]
+call_ln60                (call               ) [ 000000000000000000]
+ic_read                  (read               ) [ 000000100000000000]
+call_ln61                (call               ) [ 000000000000000000]
+va_read                  (read               ) [ 000000001000000000]
+call_ln62                (call               ) [ 000000000000000000]
+vb_read                  (read               ) [ 000000000010000000]
+call_ln63                (call               ) [ 000000000000000000]
+vc_read                  (read               ) [ 000000000000100000]
+call_ln64                (call               ) [ 000000000000000000]
+ibus_read                (read               ) [ 000000000000001000]
+call_ln65                (call               ) [ 000000000000000000]
+vbus_read                (read               ) [ 000000000000000010]
+call_ln66                (call               ) [ 000000000000000000]
+spectopmodule_ln26       (spectopmodule      ) [ 000000000000000000]
+specinterface_ln26       (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specinterface_ln0        (specinterface      ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specbitsmap_ln0          (specbitsmap        ) [ 000000000000000000]
+specaxissidechannel_ln67 (specaxissidechannel) [ 000000000000000000]
+ret_ln67                 (ret                ) [ 000000000000000000]
+</LifeTime>
+
+<model>
+
+<comp_list>
+<comp id="0" class="1000" name="ia">
+<pin_list>
+<pin id="1" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ia"/></StgValue>
+</bind>
+</comp>
+
+<comp id="2" class="1000" name="ib">
+<pin_list>
+<pin id="3" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ib"/></StgValue>
+</bind>
+</comp>
+
+<comp id="4" class="1000" name="ic">
+<pin_list>
+<pin id="5" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ic"/></StgValue>
+</bind>
+</comp>
+
+<comp id="6" class="1000" name="va">
+<pin_list>
+<pin id="7" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="va"/></StgValue>
+</bind>
+</comp>
+
+<comp id="8" class="1000" name="vb">
+<pin_list>
+<pin id="9" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="vb"/></StgValue>
+</bind>
+</comp>
+
+<comp id="10" class="1000" name="vc">
+<pin_list>
+<pin id="11" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="vc"/></StgValue>
+</bind>
+</comp>
+
+<comp id="12" class="1000" name="ibus">
+<pin_list>
+<pin id="13" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="ibus"/></StgValue>
+</bind>
+</comp>
+
+<comp id="14" class="1000" name="vbus">
+<pin_list>
+<pin id="15" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="vbus"/></StgValue>
+</bind>
+</comp>
+
+<comp id="16" class="1000" name="out_stream_V_data_V">
+<pin_list>
+<pin id="17" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="out_stream_V_data_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="18" class="1000" name="out_stream_V_keep_V">
+<pin_list>
+<pin id="19" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="out_stream_V_keep_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="20" class="1000" name="out_stream_V_strb_V">
+<pin_list>
+<pin id="21" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="out_stream_V_strb_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="22" class="1000" name="out_stream_V_last_V">
+<pin_list>
+<pin id="23" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="out_stream_V_last_V"/></StgValue>
+</bind>
+</comp>
+
+<comp id="24" class="1001" name="const_24">
+<pin_list>
+<pin id="25" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_Read.ap_none.i64"/></StgValue>
+</bind>
+</comp>
+
+<comp id="26" class="1001" name="const_26">
+<pin_list>
+<pin id="27" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="write_q32_32"/></StgValue>
+</bind>
+</comp>
+
+<comp id="28" class="1001" name="const_28">
+<pin_list>
+<pin id="29" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="30" class="1001" name="const_30">
+<pin_list>
+<pin id="31" dir="1" index="0" bw="1" slack="0"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="32" class="1001" name="const_32">
+<pin_list>
+<pin id="33" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecTopModule"/></StgValue>
+</bind>
+</comp>
+
+<comp id="34" class="1001" name="const_34">
+<pin_list>
+<pin id="35" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_4"/></StgValue>
+</bind>
+</comp>
+
+<comp id="36" class="1001" name="const_36">
+<pin_list>
+<pin id="37" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecInterface"/></StgValue>
+</bind>
+</comp>
+
+<comp id="38" class="1001" name="const_38">
+<pin_list>
+<pin id="39" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="40" class="1001" name="const_40">
+<pin_list>
+<pin id="41" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_5"/></StgValue>
+</bind>
+</comp>
+
+<comp id="42" class="1001" name="const_42">
+<pin_list>
+<pin id="43" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_0"/></StgValue>
+</bind>
+</comp>
+
+<comp id="44" class="1001" name="const_44">
+<pin_list>
+<pin id="45" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="46" class="1001" name="const_46">
+<pin_list>
+<pin id="47" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecBitsMap"/></StgValue>
+</bind>
+</comp>
+
+<comp id="48" class="1001" name="const_48">
+<pin_list>
+<pin id="49" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty"/></StgValue>
+</bind>
+</comp>
+
+<comp id="50" class="1001" name="const_50">
+<pin_list>
+<pin id="51" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_1"/></StgValue>
+</bind>
+</comp>
+
+<comp id="52" class="1001" name="const_52">
+<pin_list>
+<pin id="53" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="54" class="1001" name="const_54">
+<pin_list>
+<pin id="55" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_2"/></StgValue>
+</bind>
+</comp>
+
+<comp id="56" class="1001" name="const_56">
+<pin_list>
+<pin id="57" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="_ssdm_op_SpecAXISSideChannel"/></StgValue>
+</bind>
+</comp>
+
+<comp id="58" class="1001" name="const_58">
+<pin_list>
+<pin id="59" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name=""/></StgValue>
+</bind>
+</comp>
+
+<comp id="60" class="1001" name="const_60">
+<pin_list>
+<pin id="61" dir="1" index="0" bw="1" slack="2147483647"/>
+</pin_list>
+<bind>
+<StgValue><ssdm name="empty_3"/></StgValue>
+</bind>
+</comp>
+
+<comp id="62" class="1004" name="ia_read_read_fu_62">
+<pin_list>
+<pin id="63" dir="0" index="0" bw="64" slack="0"/>
+<pin id="64" dir="0" index="1" bw="64" slack="0"/>
+<pin id="65" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="ia_read/1 "/>
+</bind>
+</comp>
+
+<comp id="68" class="1004" name="ib_read_read_fu_68">
+<pin_list>
+<pin id="69" dir="0" index="0" bw="64" slack="0"/>
+<pin id="70" dir="0" index="1" bw="64" slack="0"/>
+<pin id="71" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="ib_read/3 "/>
+</bind>
+</comp>
+
+<comp id="74" class="1004" name="ic_read_read_fu_74">
+<pin_list>
+<pin id="75" dir="0" index="0" bw="64" slack="0"/>
+<pin id="76" dir="0" index="1" bw="64" slack="0"/>
+<pin id="77" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="ic_read/5 "/>
+</bind>
+</comp>
+
+<comp id="80" class="1004" name="va_read_read_fu_80">
+<pin_list>
+<pin id="81" dir="0" index="0" bw="64" slack="0"/>
+<pin id="82" dir="0" index="1" bw="64" slack="0"/>
+<pin id="83" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="va_read/7 "/>
+</bind>
+</comp>
+
+<comp id="86" class="1004" name="vb_read_read_fu_86">
+<pin_list>
+<pin id="87" dir="0" index="0" bw="64" slack="0"/>
+<pin id="88" dir="0" index="1" bw="64" slack="0"/>
+<pin id="89" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="vb_read/9 "/>
+</bind>
+</comp>
+
+<comp id="92" class="1004" name="vc_read_read_fu_92">
+<pin_list>
+<pin id="93" dir="0" index="0" bw="64" slack="0"/>
+<pin id="94" dir="0" index="1" bw="64" slack="0"/>
+<pin id="95" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="vc_read/11 "/>
+</bind>
+</comp>
+
+<comp id="98" class="1004" name="ibus_read_read_fu_98">
+<pin_list>
+<pin id="99" dir="0" index="0" bw="64" slack="0"/>
+<pin id="100" dir="0" index="1" bw="64" slack="0"/>
+<pin id="101" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="ibus_read/13 "/>
+</bind>
+</comp>
+
+<comp id="104" class="1004" name="vbus_read_read_fu_104">
+<pin_list>
+<pin id="105" dir="0" index="0" bw="64" slack="0"/>
+<pin id="106" dir="0" index="1" bw="64" slack="0"/>
+<pin id="107" dir="1" index="2" bw="64" slack="0"/>
+</pin_list>
+<bind>
+<opcode="read(1150) " fcode="read"/>
+<opset="vbus_read/15 "/>
+</bind>
+</comp>
+
+<comp id="110" class="1004" name="grp_write_q32_32_fu_110">
+<pin_list>
+<pin id="111" dir="0" index="0" bw="0" slack="0"/>
+<pin id="112" dir="0" index="1" bw="32" slack="0"/>
+<pin id="113" dir="0" index="2" bw="4" slack="0"/>
+<pin id="114" dir="0" index="3" bw="4" slack="0"/>
+<pin id="115" dir="0" index="4" bw="1" slack="0"/>
+<pin id="116" dir="0" index="5" bw="64" slack="0"/>
+<pin id="117" dir="0" index="6" bw="1" slack="0"/>
+<pin id="118" dir="1" index="7" bw="0" slack="2147483647"/>
+</pin_list>
+<bind>
+<opcode="call(48) " fcode="call"/>
+<opset="call_ln59/1 call_ln60/3 call_ln61/5 call_ln62/7 call_ln63/9 call_ln64/11 call_ln65/13 call_ln66/15 "/>
+</bind>
+</comp>
+
+<comp id="134" class="1005" name="ia_read_reg_134">
+<pin_list>
+<pin id="135" dir="0" index="0" bw="64" slack="1"/>
+<pin id="136" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="ia_read "/>
+</bind>
+</comp>
+
+<comp id="139" class="1005" name="ib_read_reg_139">
+<pin_list>
+<pin id="140" dir="0" index="0" bw="64" slack="1"/>
+<pin id="141" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="ib_read "/>
+</bind>
+</comp>
+
+<comp id="144" class="1005" name="ic_read_reg_144">
+<pin_list>
+<pin id="145" dir="0" index="0" bw="64" slack="1"/>
+<pin id="146" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="ic_read "/>
+</bind>
+</comp>
+
+<comp id="149" class="1005" name="va_read_reg_149">
+<pin_list>
+<pin id="150" dir="0" index="0" bw="64" slack="1"/>
+<pin id="151" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="va_read "/>
+</bind>
+</comp>
+
+<comp id="154" class="1005" name="vb_read_reg_154">
+<pin_list>
+<pin id="155" dir="0" index="0" bw="64" slack="1"/>
+<pin id="156" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="vb_read "/>
+</bind>
+</comp>
+
+<comp id="159" class="1005" name="vc_read_reg_159">
+<pin_list>
+<pin id="160" dir="0" index="0" bw="64" slack="1"/>
+<pin id="161" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="vc_read "/>
+</bind>
+</comp>
+
+<comp id="164" class="1005" name="ibus_read_reg_164">
+<pin_list>
+<pin id="165" dir="0" index="0" bw="64" slack="1"/>
+<pin id="166" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="ibus_read "/>
+</bind>
+</comp>
+
+<comp id="169" class="1005" name="vbus_read_reg_169">
+<pin_list>
+<pin id="170" dir="0" index="0" bw="64" slack="1"/>
+<pin id="171" dir="1" index="1" bw="64" slack="1"/>
+</pin_list>
+<bind>
+<opset="vbus_read "/>
+</bind>
+</comp>
+
+</comp_list>
+
+<net_list>
+<net id="66"><net_src comp="24" pin="0"/><net_sink comp="62" pin=0"/></net>
+
+<net id="67"><net_src comp="0" pin="0"/><net_sink comp="62" pin=1"/></net>
+
+<net id="72"><net_src comp="24" pin="0"/><net_sink comp="68" pin=0"/></net>
+
+<net id="73"><net_src comp="2" pin="0"/><net_sink comp="68" pin=1"/></net>
+
+<net id="78"><net_src comp="24" pin="0"/><net_sink comp="74" pin=0"/></net>
+
+<net id="79"><net_src comp="4" pin="0"/><net_sink comp="74" pin=1"/></net>
+
+<net id="84"><net_src comp="24" pin="0"/><net_sink comp="80" pin=0"/></net>
+
+<net id="85"><net_src comp="6" pin="0"/><net_sink comp="80" pin=1"/></net>
+
+<net id="90"><net_src comp="24" pin="0"/><net_sink comp="86" pin=0"/></net>
+
+<net id="91"><net_src comp="8" pin="0"/><net_sink comp="86" pin=1"/></net>
+
+<net id="96"><net_src comp="24" pin="0"/><net_sink comp="92" pin=0"/></net>
+
+<net id="97"><net_src comp="10" pin="0"/><net_sink comp="92" pin=1"/></net>
+
+<net id="102"><net_src comp="24" pin="0"/><net_sink comp="98" pin=0"/></net>
+
+<net id="103"><net_src comp="12" pin="0"/><net_sink comp="98" pin=1"/></net>
+
+<net id="108"><net_src comp="24" pin="0"/><net_sink comp="104" pin=0"/></net>
+
+<net id="109"><net_src comp="14" pin="0"/><net_sink comp="104" pin=1"/></net>
+
+<net id="119"><net_src comp="26" pin="0"/><net_sink comp="110" pin=0"/></net>
+
+<net id="120"><net_src comp="16" pin="0"/><net_sink comp="110" pin=1"/></net>
+
+<net id="121"><net_src comp="18" pin="0"/><net_sink comp="110" pin=2"/></net>
+
+<net id="122"><net_src comp="20" pin="0"/><net_sink comp="110" pin=3"/></net>
+
+<net id="123"><net_src comp="22" pin="0"/><net_sink comp="110" pin=4"/></net>
+
+<net id="124"><net_src comp="62" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="125"><net_src comp="28" pin="0"/><net_sink comp="110" pin=6"/></net>
+
+<net id="126"><net_src comp="68" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="127"><net_src comp="74" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="128"><net_src comp="80" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="129"><net_src comp="86" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="130"><net_src comp="92" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="131"><net_src comp="98" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="132"><net_src comp="104" pin="2"/><net_sink comp="110" pin=5"/></net>
+
+<net id="133"><net_src comp="30" pin="0"/><net_sink comp="110" pin=6"/></net>
+
+<net id="137"><net_src comp="62" pin="2"/><net_sink comp="134" pin=0"/></net>
+
+<net id="138"><net_src comp="134" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="142"><net_src comp="68" pin="2"/><net_sink comp="139" pin=0"/></net>
+
+<net id="143"><net_src comp="139" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="147"><net_src comp="74" pin="2"/><net_sink comp="144" pin=0"/></net>
+
+<net id="148"><net_src comp="144" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="152"><net_src comp="80" pin="2"/><net_sink comp="149" pin=0"/></net>
+
+<net id="153"><net_src comp="149" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="157"><net_src comp="86" pin="2"/><net_sink comp="154" pin=0"/></net>
+
+<net id="158"><net_src comp="154" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="162"><net_src comp="92" pin="2"/><net_sink comp="159" pin=0"/></net>
+
+<net id="163"><net_src comp="159" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="167"><net_src comp="98" pin="2"/><net_sink comp="164" pin=0"/></net>
+
+<net id="168"><net_src comp="164" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+<net id="172"><net_src comp="104" pin="2"/><net_sink comp="169" pin=0"/></net>
+
+<net id="173"><net_src comp="169" pin="1"/><net_sink comp="110" pin=5"/></net>
+
+</net_list>
+
+</model> 
+---------------- Datapath Model END ------------------
+
+* FSMD analyzer results:
+  - Output states:
+	Port: out_stream_V_data_V | {1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 }
+	Port: out_stream_V_keep_V | {1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 }
+	Port: out_stream_V_strb_V | {1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 }
+	Port: out_stream_V_last_V | {1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 }
+ - Input state : 
+	Port: make_stream : ia | {1 }
+	Port: make_stream : ib | {3 }
+	Port: make_stream : ic | {5 }
+	Port: make_stream : va | {7 }
+	Port: make_stream : vb | {9 }
+	Port: make_stream : vc | {11 }
+	Port: make_stream : ibus | {13 }
+	Port: make_stream : vbus | {15 }
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+	State 15
+	State 16
+	State 17
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+
+* Functional unit list:
+|----------|-------------------------|---------|---------|---------|
+| Operation|     Functional Unit     |  Delay  |    FF   |   LUT   |
+|----------|-------------------------|---------|---------|---------|
+|   call   | grp_write_q32_32_fu_110 |  2.648  |    32   |    18   |
+|----------|-------------------------|---------|---------|---------|
+|          |    ia_read_read_fu_62   |    0    |    0    |    0    |
+|          |    ib_read_read_fu_68   |    0    |    0    |    0    |
+|          |    ic_read_read_fu_74   |    0    |    0    |    0    |
+|   read   |    va_read_read_fu_80   |    0    |    0    |    0    |
+|          |    vb_read_read_fu_86   |    0    |    0    |    0    |
+|          |    vc_read_read_fu_92   |    0    |    0    |    0    |
+|          |   ibus_read_read_fu_98  |    0    |    0    |    0    |
+|          |  vbus_read_read_fu_104  |    0    |    0    |    0    |
+|----------|-------------------------|---------|---------|---------|
+|   Total  |                         |  2.648  |    32   |    18   |
+|----------|-------------------------|---------|---------|---------|
+
+Memories:
+N/A
+
+* Register list:
++-----------------+--------+
+|                 |   FF   |
++-----------------+--------+
+| ia_read_reg_134 |   64   |
+| ib_read_reg_139 |   64   |
+|ibus_read_reg_164|   64   |
+| ic_read_reg_144 |   64   |
+| va_read_reg_149 |   64   |
+| vb_read_reg_154 |   64   |
+|vbus_read_reg_169|   64   |
+| vc_read_reg_159 |   64   |
++-----------------+--------+
+|      Total      |   512  |
++-----------------+--------+
+
+* Multiplexer (MUX) list: 
+|-------------------------|------|------|------|--------||---------||---------||---------|
+|           Comp          |  Pin | Size |  BW  | S x BW ||  Delay  ||    FF   ||   LUT   |
+|-------------------------|------|------|------|--------||---------||---------||---------|
+| grp_write_q32_32_fu_110 |  p5  |  16  |  64  |  1024  ||    0    ||    65   |
+| grp_write_q32_32_fu_110 |  p6  |   2  |   1  |    2   |
+|-------------------------|------|------|------|--------||---------||---------||---------|
+|          Total          |      |      |      |  1026  ||  3.001  ||    0    ||    65   |
+|-------------------------|------|------|------|--------||---------||---------||---------|
+
+
+
+* Summary:
++-----------+--------+--------+--------+
+|           |  Delay |   FF   |   LUT  |
++-----------+--------+--------+--------+
+|  Function |    2   |   32   |   18   |
+|   Memory  |    -   |    -   |    -   |
+|Multiplexer|    3   |    0   |   65   |
+|  Register |    -   |   512  |    -   |
++-----------+--------+--------+--------+
+|   Total   |    5   |   544  |   83   |
++-----------+--------+--------+--------+

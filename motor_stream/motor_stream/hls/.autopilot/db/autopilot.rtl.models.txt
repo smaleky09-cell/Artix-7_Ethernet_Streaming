@@ -1,0 +1,6 @@
+make_stream_regslice_both
+make_stream_regslice_both
+make_stream_regslice_both
+make_stream_regslice_both
+write_q32_32
+make_stream

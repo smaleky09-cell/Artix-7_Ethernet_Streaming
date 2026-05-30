@@ -1,0 +1,3 @@
+relativeroot=C:/FPGA/microblaze_example/motor_stream
+original_argv=--mode hls --csim --config C:\FPGA\microblaze_example\motor_stream\hls_config.cfg --work_dir motor_stream 
+

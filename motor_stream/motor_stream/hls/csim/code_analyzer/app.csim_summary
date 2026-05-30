@@ -1,0 +1,80 @@
+<ENTRY>
+{
+ "thisFile": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls\\csim\\code_analyzer\\app.csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Mon May 25 09:37:38 2026",
+ "timestampMillis": "1779665858248",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [],
+  "toolVersion": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Mon May 25 09:37:38 2026",
+ "timestampMillis": "1779665858249",
+ "buildStep": {
+  "cmdId": "8c80cc4c-57c9-11f1-a8bb-5cb47e772daa",
+  "name": "vitis_c++",
+  "logFile": "",
+  "commandLine": "vitis_c++ code_analyzer",
+  "args": [
+   "code_analyzer"
+  ],
+  "iniFiles": [],
+  "cwd": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Mon May 25 09:37:38 2026",
+ "timestampMillis": "1779665858256",
+ "status": {
+  "cmdId": "8c80cc4c-57c9-11f1-a8bb-5cb47e772daa",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Mon May 25 09:37:39 2026",
+ "timestampMillis": "1779665859222",
+ "status": {
+  "cmdId": "8c80cc4c-57c9-11f1-a8bb-5cb47e772daa",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Mon May 25 09:37:39 2026",
+ "timestampMillis": "1779665859224",
+ "report": {
+  "path": "C:\\FPGA\\microblaze_example\\motor_stream",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "VCXX_CODE_ANALYZER",
+  "cmdId": "8c80cc4c-57c9-11f1-a8bb-5cb47e772daa"
+ }
+}
+</ENTRY>

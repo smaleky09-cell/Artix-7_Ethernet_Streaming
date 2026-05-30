@@ -1,0 +1,124 @@
+
+
+================================================================
+== Synthesis Summary Report of 'make_stream'
+================================================================
++ General Information: 
+    * Date:           Mon May 25 08:30:24 2026
+    * Version:        2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:        motor_stream
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: artix7
+    * Target device:  xc7a200t-fbv484-2
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +-----------------+------+-------+---------+-----------+----------+---------+------+----------+------+----+-----------+-----------+-----+
+    |     Modules     | Issue|       | Latency |  Latency  | Iteration|         | Trip |          |      |    |           |           |     |
+    |     & Loops     | Type | Slack | (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined| BRAM | DSP|     FF    |    LUT    | URAM|
+    +-----------------+------+-------+---------+-----------+----------+---------+------+----------+------+----+-----------+-----------+-----+
+    |+ make_stream    |     -|  35.40|       32|  1.600e+03|         -|       33|     -|        no|     -|   -|  606 (~0%)|  237 (~0%)|    -|
+    | + write_q32_32  |     -|  35.40|        2|    100.000|         -|        2|     -|        no|     -|   -|   35 (~0%)|   54 (~0%)|    -|
+    +-----------------+------+-------+---------+-----------+----------+---------+------+----------+------+----+-----------+-----------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AXIS
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| Interface  | Direction | Register Mode | TDATA | TKEEP | TLAST | TREADY | TSTRB | TVALID |
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+| out_stream | out       | both          | 32    | 4     | 1     | 1      | 4     | 1      |
++------------+-----------+---------------+-------+-------+-------+--------+-------+--------+
+
+* Other Ports
++------+---------+-----------+----------+
+| Port | Mode    | Direction | Bitwidth |
++------+---------+-----------+----------+
+| ia   | ap_none | in        | 64       |
+| ib   | ap_none | in        | 64       |
+| ibus | ap_none | in        | 64       |
+| ic   | ap_none | in        | 64       |
+| va   | ap_none | in        | 64       |
+| vb   | ap_none | in        | 64       |
+| vbus | ap_none | in        | 64       |
+| vc   | ap_none | in        | 64       |
++------+---------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------------------------------+
+| Interface | Type       | Ports                             |
++-----------+------------+-----------------------------------+
+| ap_clk    | clock      | ap_clk                            |
+| ap_rst_n  | reset      | ap_rst_n                          |
+| ap_ctrl   | ap_ctrl_hs | ap_done ap_idle ap_ready ap_start |
++-----------+------------+-----------------------------------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++------------+-----------+---------------------------------------------------------+
+| Argument   | Direction | Datatype                                                |
++------------+-----------+---------------------------------------------------------+
+| ia         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| ib         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| ic         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| va         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| vb         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| vc         | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| ibus       | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| vbus       | in        | ap_fixed<64, 32, AP_TRN, AP_WRAP, 0>                    |
+| out_stream | out       | stream<hls::axis<ap_uint<32>, 0, 0, 0, '8', false>, 0>& |
++------------+-----------+---------------------------------------------------------+
+
+* SW-to-HW Mapping
++------------+--------------+-----------+
+| Argument   | HW Interface | HW Type   |
++------------+--------------+-----------+
+| ia         | ia           | port      |
+| ib         | ib           | port      |
+| ic         | ic           | port      |
+| va         | va           | port      |
+| vb         | vb           | port      |
+| vc         | vc           | port      |
+| ibus       | ibus         | port      |
+| vbus       | vbus         | port      |
+| out_stream | out_stream   | interface |
++------------+--------------+-----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
+  No bind op info in design
+
+================================================================
+== Storage Report
+================================================================
+  No bind storage info in design
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------+------------------------+---------------------------------------------------+
+| Type      | Options                | Location                                          |
++-----------+------------------------+---------------------------------------------------+
+| interface | ap_none port=ia        | motor_to_stream.cpp:38 in make_stream, ia         |
+| interface | ap_none port=ib        | motor_to_stream.cpp:39 in make_stream, ib         |
+| interface | ap_none port=ic        | motor_to_stream.cpp:40 in make_stream, ic         |
+| interface | ap_none port=va        | motor_to_stream.cpp:41 in make_stream, va         |
+| interface | ap_none port=vb        | motor_to_stream.cpp:42 in make_stream, vb         |
+| interface | ap_none port=vc        | motor_to_stream.cpp:43 in make_stream, vc         |
+| interface | ap_none port=ibus      | motor_to_stream.cpp:44 in make_stream, ibus       |
+| interface | ap_none port=vbus      | motor_to_stream.cpp:45 in make_stream, vbus       |
+| interface | axis port=out_stream   | motor_to_stream.cpp:47 in make_stream, out_stream |
+| interface | ap_ctrl_hs port=return | motor_to_stream.cpp:48 in make_stream, return     |
++-----------+------------------------+---------------------------------------------------+
+
+

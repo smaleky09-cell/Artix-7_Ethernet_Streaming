@@ -1,0 +1,130 @@
+
+
+================================================================
+== Vitis HLS Report for 'write_q32_32'
+================================================================
+* Date:           Mon May 25 08:30:23 2026
+
+* Version:        2024.2 (Build 5238294 on Nov  8 2024)
+* Project:        motor_stream
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: artix7
+* Target device:  xc7a200t-fbv484-2
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  50.00 ns|  1.096 ns|    13.50 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        2|        2|  0.100 us|  0.100 us|    2|    2|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 3
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 1.09>
+ST_1 : Operation 4 [1/1] (0.00ns)   --->   "%value_read = read i64 @_ssdm_op_Read.ap_auto.i64, i64 %value_r" [motor_to_stream.cpp:5]   --->   Operation 4 'read' 'value_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 5 [1/1] (0.00ns)   --->   "%low_word_data = trunc i64 %value_read" [motor_to_stream.cpp:12]   --->   Operation 5 'trunc' 'low_word_data' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 6 [1/1] (1.09ns)   --->   "%write_ln16 = write void @_ssdm_op_Write.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i32 %low_word_data, i4 15, i4 15, i1 0" [motor_to_stream.cpp:16]   --->   Operation 6 'write' 'write_ln16' <Predicate = true> <Delay = 1.09> <CoreInst = "regslice">   --->   Core 135 'regslice' <Latency = 0> <II = 1> <Delay = 1.62> <Adapter> <Opcode : 'read' 'write'>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%high_word_data = partselect i32 @_ssdm_op_PartSelect.i32.i64.i32.i32, i64 %value_read, i32 32, i32 63" [motor_to_stream.cpp:19]   --->   Operation 7 'partselect' 'high_word_data' <Predicate = true> <Delay = 0.00>
+
+State 2 <SV = 1> <Delay = 1.09>
+ST_2 : Operation 8 [1/1] (0.00ns)   --->   "%last_value_read = read i1 @_ssdm_op_Read.ap_auto.i1, i1 %last_value_r" [motor_to_stream.cpp:5]   --->   Operation 8 'read' 'last_value_read' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 9 [1/1] (1.09ns)   --->   "%write_ln23 = write void @_ssdm_op_Write.axis.volatile.i32P0A.i4P0A.i4P0A.i1P0A, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 %out_stream_V_last_V, i32 %high_word_data, i4 15, i4 15, i1 %last_value_read" [motor_to_stream.cpp:23]   --->   Operation 9 'write' 'write_ln23' <Predicate = true> <Delay = 1.09> <CoreInst = "regslice">   --->   Core 135 'regslice' <Latency = 0> <II = 1> <Delay = 1.62> <Adapter> <Opcode : 'read' 'write'>
+
+State 3 <SV = 2> <Delay = 0.00>
+ST_3 : Operation 10 [1/1] (0.00ns)   --->   "%specaxissidechannel_ln0 = specaxissidechannel void @_ssdm_op_SpecAXISSideChannel, i32 %out_stream_V_data_V, i4 %out_stream_V_keep_V, i4 %out_stream_V_strb_V, i1 0, i1 %out_stream_V_last_V, i1 0, i1 0, void @empty_3"   --->   Operation 10 'specaxissidechannel' 'specaxissidechannel_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i1 %out_stream_V_last_V, i4 %out_stream_V_strb_V, i4 %out_stream_V_keep_V, i32 %out_stream_V_data_V, void @empty_1, i32 0, i32 0, void @empty_2, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 12 [1/1] (0.00ns)   --->   "%ret_ln24 = ret" [motor_to_stream.cpp:24]   --->   Operation 12 'ret' 'ret_ln24' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 50.000ns, clock uncertainty: 13.500ns.
+
+ <State 1>: 1.096ns
+The critical path consists of the following:
+	wire read operation ('value_read', motor_to_stream.cpp:5) on port 'value_r' (motor_to_stream.cpp:5) [10]  (0.000 ns)
+	axis write operation ('write_ln16', motor_to_stream.cpp:16) on port 'out_stream_V_data_V' (motor_to_stream.cpp:16) [12]  (1.096 ns)
+
+ <State 2>: 1.096ns
+The critical path consists of the following:
+	wire read operation ('last_value_read', motor_to_stream.cpp:5) on port 'last_value_r' (motor_to_stream.cpp:5) [9]  (0.000 ns)
+	axis write operation ('write_ln23', motor_to_stream.cpp:23) on port 'out_stream_V_data_V' (motor_to_stream.cpp:23) [14]  (1.096 ns)
+
+ <State 3>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

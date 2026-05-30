@@ -1,0 +1,1060 @@
+parallelismSelector::VERBO: Summary of inputs: 
+parallelismSelector::VERBO: Output directory: "C:\FPGA\microblaze_example\motor_stream\motor_stream\hls\csim\code_analyzer\output"
+parallelismSelector::VERBO: spec:0:0: info: Will use basepath at location C:\FPGA\microblaze_example\motor_stream
+parallelismSelector::VERBO: FPGA clock frequency is set to 20 MHz
+parallelismSelector::VERBO: Will use user-driven complete partitioning settings
+parallelismSelector::VERBO: Arrays with less than or equal to 4 elements that appear in the codegen directives will be completely partitioned
+parallelismSelector::VERBO: spec:0:0: info: Will use IR Module file at location C:\FPGA\microblaze_example\motor_stream\motor_stream\hls\csim\code_analyzer\.internal\instrument\app_0\annotated.bc
+parallelismSelector::VERBO: FPGA frequency: 20000000 Hz
+parallelismSelector::VERBO: perfEst.logicModel:0:0: info: The requested frequency (20 MHz) is below the supported frequency range [100 MHz : 1000 MHz]. The lowest limit in the range, 100 MHz, will be used as the estimation frequency
+parallelismSelector::VERBO: Using FPGA frequency for HLS estimations: 100000000 Hz
+parallelismSelector::VERBO: [Model Builder] Extracting logic model object from: C:\Xilinx\Vitis\2024.2\vcxx\data\platform\logic\artix7.logic
+parallelismSelector::VERBO: Device characteristics: Area -- (LUTs: 134600, FFs: 269200, DSPs: 740, BRAMs: 730, URAMs: 0)
+parallelismSelector::VERBO: Maximum area for the hardware functions: AreaConstraint -- (LUTs: 134600, FFs: 269200, DSPs: 740, BRAMs: 730, URAMs: 0)
+parallelismSelector::VERBO: Code Analyzer Id: 0
+parallelismSelector::VERBO: Dataflow Hardware Function: _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE
+parallelismSelector::VERBO: Adding outline as primary transformation
+parallelismSelector::VERBO: RecipeFile: "C:\FPGA\microblaze_example\motor_stream\motor_stream\hls\csim\code_analyzer\.internal\dataflow\0\recipe.json"
+parallelismSelector::VERBO: Applying transformation: (region_outline)
+parallelismSelector::VERBO: Applying transformation: (outline)
+parallelismSelector::VERBO: Alias Equivalence: (Var <- { Pointees })
+                              1625 <- {1625}
+                              1626 <- {1626}
+                              1627 <- {1627}
+                              1628 <- {1628}
+                              1629 <- {1629}
+                              1630 <- {1630}
+                              1631 <- {1631}
+                              1632 <- {1632}
+                              1633 <- {1633}
+                              1650 <- {1633, 1666, 1668, 1670, 1672, 1674, 1676, 1678, 1680}
+                              1666 <- {1633}
+                              1668 <- {1633}
+                              1670 <- {1633}
+                              1672 <- {1633}
+                              1674 <- {1633}
+                              1676 <- {1633}
+                              1678 <- {1633}
+                              1680 <- {1633}
+                            
+parallelismSelector::VERBO: No optimization objective set
+parallelismSelector::VERBO: Variable Infos:
+parallelismSelector::VERBO:     'ia' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:27:0 VariableId 1625
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ib' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:28:0 VariableId 1626
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ic' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:29:0 VariableId 1627
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'va' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:30:0 VariableId 1628
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vb' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:31:0 VariableId 1629
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vc' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:32:0 VariableId 1630
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ibus' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:33:0 VariableId 1631
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vbus' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:34:0 VariableId 1632
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1633
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 697
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:4:0 VariableId 1650
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 698
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'value' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:5:0 VariableId 1651
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 698
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'last_value' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:6:0 VariableId 1652
+                                  ElementBitsize=1
+                                  IsHlsStream=no
+                                  FunctionId= 698
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'low_word' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:11:0 VariableId 1654
+                                  ElementBitsize=96
+                                  IsHlsStream=no
+                                  FunctionId= 698
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=no
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'high_word' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:18:0 VariableId 1655
+                                  ElementBitsize=96
+                                  IsHlsStream=no
+                                  FunctionId= 698
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=no
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1666
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 699
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ia' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:27:0 VariableId 1667
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 699
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1668
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 700
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ib' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:28:0 VariableId 1669
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 700
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1670
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 701
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ic' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:29:0 VariableId 1671
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 701
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1672
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 702
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'va' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:30:0 VariableId 1673
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 702
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1674
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 703
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vb' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:31:0 VariableId 1675
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 703
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1676
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 704
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vc' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:32:0 VariableId 1677
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 704
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1678
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 705
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'ibus' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:33:0 VariableId 1679
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 705
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'out_stream' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:35:0 VariableId 1680
+                                  ElementBitsize=64
+                                  IsHlsStream=yes
+                                  FunctionId= 706
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[-- ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO:     'vbus' C:/FPGA/microblaze_example/motor_stream\motor_to_stream.cpp:34:0 VariableId 1681
+                                  ElementBitsize=64
+                                  IsHlsStream=no
+                                  FunctionId= 706
+                                  IsArray=no
+                                  IsValidArray=no
+                                  IsArgument=yes
+                                  Elements=[ ]
+                                  HasInsertionLoc=yes
+                                  IsFromSystemFunction=no
+parallelismSelector::VERBO: Equivalence table
+                             Object with value: 1633 is mapped to the object with value: 1633
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1666 is mapped to the object with value: 1633
+                             Object with value: 1668 is mapped to the object with value: 1633
+                             Object with value: 1670 is mapped to the object with value: 1633
+                             Object with value: 1672 is mapped to the object with value: 1633
+                             Object with value: 1674 is mapped to the object with value: 1633
+                             Object with value: 1676 is mapped to the object with value: 1633
+                             Object with value: 1678 is mapped to the object with value: 1633
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Nesting structure:
+                            (empty)
+parallelismSelector::VERBO: Nesting structure after dynamic trip count update:
+                            (empty)
+parallelismSelector::VERBO: Function 'make_stream' not inlined as per top-levels
+parallelismSelector::VERBO: Function 'Outline_T3_F697_R2_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T4_F697_R3_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T5_F697_R4_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T6_F697_R5_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T7_F697_R6_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T8_F697_R7_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T9_F697_R8_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'Outline_T10_F697_R9_Call' not inlined as per dataflow task
+parallelismSelector::VERBO: Function 'write_q32_32' inlined as per Vitis C++ heuristic
+parallelismSelector::VERBO: Nesting structure after static trip count upper bound calculation for symbolically bounded loops:
+                            (empty)
+parallelismSelector::VERBO: Initial branch:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Initial branch after first round of constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Nesting structure after user pragma constraints:
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying user pragma constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying Xilinx constraints:
+                            FunctionPipelineTopLevel: Maybe
+                            (empty)
+parallelismSelector::VERBO: DataflowConstrainer: Constraining Func/Loop with Id 697
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1625
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1626
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1627
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1628
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1629
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1630
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1631
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1632
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: Has no VariableSettingSpace: VarId=1633
+parallelismSelector::VERBO: DataflowConstrainer: No VarIds in Loop/Func to be constrained
+parallelismSelector::VERBO: Initial branch after applying dataflow constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Removing reshape options from the design space because optimizing reshape is disabled
+                            
+parallelismSelector::VERBO: Initial branch after applying heuristic constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after applying second round of Xilinx constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after performance pragma constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial branch after PerfEst evaluation constraints:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Initial constrained branch:
+                            FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: HPE - Calculating latency and area for design space...
+                            Setting Space: FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Calculating latency for top level hw function: make_stream
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(3 F=699) (1666->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(11 F=698) (1650->1666)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T3_F697_R2_Call" (FunctionId 699):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T3_F697_R2_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot_iso0, newFuncRoot
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(4 F=700) (1668->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(12 F=698) (1650->1668)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T4_F697_R3_Call" (FunctionId 700):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T4_F697_R3_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(5 F=701) (1670->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(13 F=698) (1650->1670)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T5_F697_R4_Call" (FunctionId 701):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T5_F697_R4_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(6 F=702) (1672->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(14 F=698) (1650->1672)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T6_F697_R5_Call" (FunctionId 702):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T6_F697_R5_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(7 F=703) (1674->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(15 F=698) (1650->1674)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T7_F697_R6_Call" (FunctionId 703):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T7_F697_R6_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(8 F=704) (1676->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(16 F=698) (1650->1676)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T8_F697_R7_Call" (FunctionId 704):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T8_F697_R7_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(9 F=705) (1678->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(17 F=698) (1650->1678)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T9_F697_R8_Call" (FunctionId 705):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T9_F697_R8_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot_iso0, newFuncRoot
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(10 F=706) (1680->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(18 F=698) (1650->1680)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T10_F697_R9_Call" (FunctionId 706):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T10_F697_R9_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "make_stream" (FunctionId 697):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE
+parallelismSelector::VERBO:          - EndCycles: codeRepl2 -> {1: 16}
+parallelismSelector::VERBO:          - EndCycles: codeRepl3 -> {1: 21}
+parallelismSelector::VERBO:          - EndCycles: codeRepl5 -> {1: 31}
+parallelismSelector::VERBO:          - EndCycles: codeRepl -> {1: 6}
+parallelismSelector::VERBO:          - EndCycles: codeRepl1 -> {1: 11}
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: codeRepl7 -> {1: 41}
+parallelismSelector::VERBO:          - EndCycles: codeRepl6 -> {1: 36}
+parallelismSelector::VERBO:          - EndCycles: codeRepl4 -> {1: 26}
+parallelismSelector::VERBO:          - EndCycles: entry_iso9 -> {1: 41}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 41}
+parallelismSelector::VERBO:        - Critical path: codeRepl2, codeRepl3, codeRepl5, codeRepl, codeRepl1, entry, codeRepl7, codeRepl6, codeRepl4, entry_iso9
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Filling in latencies and intervals per loop...
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE : 697
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(3 F=699) (1666->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T3_F697_R2_Call : 699
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(11 F=698) (1650->1666)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb : 698
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(4 F=700) (1668->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T4_F697_R3_Call : 700
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(12 F=698) (1650->1668)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(5 F=701) (1670->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T5_F697_R4_Call : 701
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(13 F=698) (1650->1670)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(6 F=702) (1672->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T6_F697_R5_Call : 702
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(14 F=698) (1650->1672)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(7 F=703) (1674->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T7_F697_R6_Call : 703
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(15 F=698) (1650->1674)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(8 F=704) (1676->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T8_F697_R7_Call : 704
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(16 F=698) (1650->1676)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(9 F=705) (1678->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T9_F697_R8_Call : 705
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(17 F=698) (1650->1678)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(10 F=706) (1680->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T10_F697_R9_Call : 706
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(18 F=698) (1650->1680)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Is valid space because UsedArea.Max <= GlobalConstr.AreaConstr
+parallelismSelector::VERBO: Initial constrained branch with estimates:
+                            FunctionPipelineTopLevel: No
+                            Id: 0 contains valid solution: --, min-max latency/interval:  lat 41 intv 42, min-max area:  LUTs: 80 FFs: 8 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Initial FPGA area occupied (min): Area -- (LUTs: 80, FFs: 8, DSPs: 0, BRAMs: 0, URAMs: 0)
+parallelismSelector::VERBO: Initial FPGA area occupied (max): Area -- (LUTs: 80, FFs: 8, DSPs: 0, BRAMs: 0, URAMs: 0)
+parallelismSelector::VERBO: HPE - Calculating latency and area for design space...
+                            Setting Space: FunctionPipelineTopLevel: No
+                            (empty)
+parallelismSelector::VERBO: Calculating latency for top level hw function: make_stream
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(3 F=699) (1666->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(11 F=698) (1650->1666)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T3_F697_R2_Call" (FunctionId 699):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T3_F697_R2_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot_iso0, newFuncRoot
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(4 F=700) (1668->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(12 F=698) (1650->1668)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T4_F697_R3_Call" (FunctionId 700):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T4_F697_R3_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(5 F=701) (1670->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(13 F=698) (1650->1670)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T5_F697_R4_Call" (FunctionId 701):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T5_F697_R4_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(6 F=702) (1672->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(14 F=698) (1650->1672)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T6_F697_R5_Call" (FunctionId 702):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T6_F697_R5_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(7 F=703) (1674->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(15 F=698) (1650->1674)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T7_F697_R6_Call" (FunctionId 703):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T7_F697_R6_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(8 F=704) (1676->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(16 F=698) (1650->1676)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T8_F697_R7_Call" (FunctionId 704):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T8_F697_R7_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(9 F=705) (1678->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(17 F=698) (1650->1678)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T9_F697_R8_Call" (FunctionId 705):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T9_F697_R8_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot_iso0, newFuncRoot
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(10 F=706) (1680->1633)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [LatencyEstimationVisitor] CallSite: CS(18 F=698) (1650->1680)
+parallelismSelector::VERBO: [LatencyEstimationVisitor] Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: Analyzing Function "write_q32_32" (FunctionId 698):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 3}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 3}
+parallelismSelector::VERBO:        - Critical path: entry
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "Outline_T10_F697_R9_Call" (FunctionId 706):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: Outline_T10_F697_R9_Call
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: newFuncRoot_iso0 -> {1: 4}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 4}
+parallelismSelector::VERBO:        - Critical path: newFuncRoot, newFuncRoot_iso0
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Analyzing Function "make_stream" (FunctionId 697):
+parallelismSelector::VERBO:     MARegionScheduler::finalize():
+parallelismSelector::VERBO:        - Function: _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE
+parallelismSelector::VERBO:          - EndCycles: codeRepl2 -> {1: 16}
+parallelismSelector::VERBO:          - EndCycles: codeRepl3 -> {1: 21}
+parallelismSelector::VERBO:          - EndCycles: codeRepl5 -> {1: 31}
+parallelismSelector::VERBO:          - EndCycles: codeRepl -> {1: 6}
+parallelismSelector::VERBO:          - EndCycles: codeRepl1 -> {1: 11}
+parallelismSelector::VERBO:          - EndCycles: entry -> {1: 1}
+parallelismSelector::VERBO:          - EndCycles: codeRepl7 -> {1: 41}
+parallelismSelector::VERBO:          - EndCycles: codeRepl6 -> {1: 36}
+parallelismSelector::VERBO:          - EndCycles: codeRepl4 -> {1: 26}
+parallelismSelector::VERBO:          - EndCycles: entry_iso9 -> {1: 41}
+parallelismSelector::VERBO:        - MaxEndCycle: {1: 41}
+parallelismSelector::VERBO:        - Critical path: codeRepl2, codeRepl3, codeRepl5, codeRepl, codeRepl1, entry, codeRepl7, codeRepl6, codeRepl4, entry_iso9
+parallelismSelector::VERBO: 
+parallelismSelector::VERBO: Filling in latencies and intervals per loop...
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE : 697
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(3 F=699) (1666->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T3_F697_R2_Call : 699
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(11 F=698) (1650->1666)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1650 is mapped to the object with value: 1633
+                             Object with value: 1666 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: _ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb : 698
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(4 F=700) (1668->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1668 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T4_F697_R3_Call : 700
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(12 F=698) (1650->1668)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(5 F=701) (1670->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1670 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T5_F697_R4_Call : 701
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(13 F=698) (1650->1670)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(6 F=702) (1672->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1672 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T6_F697_R5_Call : 702
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(14 F=698) (1650->1672)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(7 F=703) (1674->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1674 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T7_F697_R6_Call : 703
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(15 F=698) (1650->1674)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(8 F=704) (1676->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1676 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T8_F697_R7_Call : 704
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(16 F=698) (1650->1676)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(9 F=705) (1678->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1678 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T9_F697_R8_Call : 705
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(17 F=698) (1650->1678)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(10 F=706) (1680->1633)
+parallelismSelector::VERBO:   New Equivalence table
+                             Object with value: 1680 is mapped to the object with value: 1633
+                            
+parallelismSelector::VERBO: [AreaEstimationVisitor] Func: Outline_T10_F697_R9_Call : 706
+parallelismSelector::VERBO: [AreaEstimationVisitor] CallSite: CS(18 F=698) (1650->1680)
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 10 FFs: 1 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [Finalize] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Total shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Total unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: [AreaEstimationVisitor] Self shareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0 Self unshareable area: LUTs: 0 FFs: 0 DSPs: 0 BRAMs: 0
+parallelismSelector::VERBO: Estimated metrics for the application:
+parallelismSelector::VERBO: Function with Id 697:
+parallelismSelector::VERBO:     Interval: 42 - 42
+                                Latency: 41 - 41
+parallelismSelector::VERBO: Function with Id 698:
+parallelismSelector::VERBO:     Interval: 4 - 4
+                                Latency: 3 - 3
+parallelismSelector::VERBO: Function with Id 699:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 700:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 701:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 702:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 703:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 704:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 705:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Function with Id 706:
+parallelismSelector::VERBO:     Interval: 5 - 5
+                                Latency: 4 - 4
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:59-59:5-43, TI: 4) for RegionTask 'Task(T3,F697,R2)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:60-60:5-43, TI: 4) for RegionTask 'Task(T4,F697,R3)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:61-61:5-43, TI: 4) for RegionTask 'Task(T5,F697,R4)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:62-62:5-43, TI: 4) for RegionTask 'Task(T6,F697,R5)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:63-63:5-43, TI: 4) for RegionTask 'Task(T7,F697,R6)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:64-64:5-43, TI: 4) for RegionTask 'Task(T8,F697,R7)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:65-65:5-43, TI: 4) for RegionTask 'Task(T9,F697,R8)'
+parallelismSelector::VERBO: Adding CallGuidance(SourceRange: C:\FPGA\microblaze_example\motor_stream\motor_to_stream.cpp:66-66:5-42, TI: 4) for RegionTask 'Task(T10,F697,R9)'

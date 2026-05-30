@@ -1,0 +1,20 @@
+{
+    "1": {
+        "name": "write_q32_32",
+        "file": "motor_to_stream.cpp",
+        "fileloc": "3",
+        "instructions": "9",
+        "total_instructions": "9",
+        "calls": "",
+        "basicblocks": "1"
+    },
+    "0": {
+        "name": "make_stream",
+        "file": "motor_to_stream.cpp",
+        "fileloc": "26",
+        "instructions": "41",
+        "total_instructions": "113",
+        "calls": "1 1 1 1 1 1 1 1",
+        "basicblocks": "1"
+    }
+}

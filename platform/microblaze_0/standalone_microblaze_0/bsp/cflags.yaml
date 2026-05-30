@@ -1,0 +1,2 @@
+cflags: -mlittle-endian -mno-xl-soft-mul -mcpu=v11.0
+libpath: microblazeeb-xilinx-elf/usr/lib/le/m/

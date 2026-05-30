@@ -1,0 +1,50 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: motor_to_stream.cpp, Line: 59, Column: 5 }
+Function:        _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'write_q32_32(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, bool)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'make_stream(ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 37, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: motor_to_stream.cpp, Line: 59, Column: 5 }
+Function:        _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'write_q32_32(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, bool)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'make_stream(ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 37, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_make_stream_ir
+Args:            
+  - Callee:          'make_stream(ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 37, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_make_stream_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: motor_to_stream.cpp, Line: 59, Column: 5 }
+Function:        _Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELm0ELm0ELm0ELh56ELb0EEELi0EEE
+Args:            
+  - Callee:          'write_q32_32(hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, bool)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 8, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'make_stream(ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<64, 32, (ap_q_mode)5, (ap_o_mode)3, 0>, hls::stream<hls::axis<ap_uint<32>, 0ul, 0ul, 0ul, (unsigned char)56, false>, 0>&)'
+    DebugLoc:        { File: motor_to_stream.cpp, Line: 37, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

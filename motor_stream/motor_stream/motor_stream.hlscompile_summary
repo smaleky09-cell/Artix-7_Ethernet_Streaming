@@ -1,0 +1,246 @@
+<ENTRY>
+{
+ "thisFile": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\motor_stream.hlscompile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "05/25/26 08:29:25",
+ "timestampMillis": "1779661765524",
+ "buildStep": {
+  "cmdId": "50b59ae4-b70e-4e3f-8a82-843a689dc872",
+  "name": "v++",
+  "logFile": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\logs\\motor_stream.steps.log",
+  "commandLine": "C:/Xilinx/Vitis/2024.2/bin/unwrapped/win64.o/v++.exe  -c --mode hls --config C:\\FPGA\\microblaze_example\\motor_stream\\hls_config.cfg --work_dir motor_stream ",
+  "args": [
+   "-c",
+   "--mode",
+   "hls",
+   "--config",
+   "C:\\FPGA\\microblaze_example\\motor_stream\\hls_config.cfg",
+   "--work_dir",
+   "motor_stream"
+  ],
+  "iniFiles": [
+   {
+    "path": "C:/FPGA\\microblaze_example\\motor_stream\\hls_config.cfg",
+    "content": "part=xc7a200tfbv484-2\n\n[hls]\nflow_target=vivado\npackage.output.format=rtl\npackage.output.syn=false\nclock=50ns\ncsim.code_analyzer=1\ntb.file=make_stream_test.cpp\nsyn.file=motor_to_stream.cpp\nsyn.file=motor_to_steam.h\nsyn.top=make_stream"
+   }
+  ],
+  "cwd": "C:\\FPGA\\microblaze_example\\motor_stream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/25/26 08:29:25",
+ "timestampMillis": "1779661765526",
+ "status": {
+  "cmdId": "50b59ae4-b70e-4e3f-8a82-843a689dc872",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799054",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_COMPILE",
+  "target": "TT_HW",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "make_stream",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+     "C:/FPGA\\microblaze_example\\motor_stream\\motor_to_steam.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2024.2"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799056",
+ "buildStep": {
+  "cmdId": "d210261b-cb53-4313-87d3-cf28590890a0",
+  "name": "",
+  "logFile": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\FPGA\\microblaze_example\\motor_stream"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799058",
+ "status": {
+  "cmdId": "d210261b-cb53-4313-87d3-cf28590890a0",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799058",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls\\hls_data.json",
+  "name": "",
+  "fileType": "JSON",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799059",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls\\syn\\report\\csynth.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:29:59",
+ "timestampMillis": "1779661799060",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls\\syn\\report\\csynth.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:30:26",
+ "timestampMillis": "1779661826811",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:30:26",
+ "timestampMillis": "1779661826812",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:30:26",
+ "timestampMillis": "1779661826814",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_SCHEDULE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/25/26 08:30:26",
+ "timestampMillis": "1779661826815",
+ "status": {
+  "cmdId": "d210261b-cb53-4313-87d3-cf28590890a0",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "05/25/26 08:30:27",
+ "timestampMillis": "1779661827144",
+ "status": {
+  "cmdId": "50b59ae4-b70e-4e3f-8a82-843a689dc872",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:30:27",
+ "timestampMillis": "1779661827192",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\reports\\v++_compile_motor_stream_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "05/25/26 08:30:27",
+ "timestampMillis": "1779661827194",
+ "report": {
+  "path": "C:/FPGA\\microblaze_example\\motor_stream\\motor_stream\\reports\\.db\\v++_compile_motor_stream_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

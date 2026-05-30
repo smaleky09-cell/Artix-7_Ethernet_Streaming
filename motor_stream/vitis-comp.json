@@ -1,0 +1,12 @@
+{
+  "name": "motor_stream",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "motor_stream"
+  },
+  "template": "empty_hls_component"
+}

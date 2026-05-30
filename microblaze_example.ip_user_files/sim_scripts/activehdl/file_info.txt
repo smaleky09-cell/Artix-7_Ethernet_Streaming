@@ -1,0 +1,4 @@
+xpm_cdc.sv,systemverilog,xpm,../../../../../../../../../../../Xilinx/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv,incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/3cbc"incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl"
+xpm_memory.sv,systemverilog,xpm,../../../../../../../../../../../Xilinx/Vivado/2024.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv,incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/3cbc"incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl"
+xpm_VCOMP.vhd,vhdl,xpm,../../../../../../../../../../../Xilinx/Vivado/2024.2/data/ip/xpm/xpm_VCOMP.vhd,incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/3cbc"incdir="../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl"
+glbl.v,Verilog,xil_defaultlib,glbl.v

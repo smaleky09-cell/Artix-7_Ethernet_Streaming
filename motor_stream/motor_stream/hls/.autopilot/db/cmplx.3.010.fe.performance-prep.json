@@ -1,0 +1,36 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "2 2 2 2 2 2 2 2",
+    "file": "motor_to_stream.cpp",
+    "fileloc": 26,
+    "instructions": 31,
+    "name": "make_stream",
+    "total_instructions": 735
+  },
+  "1": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "motor_to_stream.cpp",
+    "fileloc": 3,
+    "instructions": 1,
+    "name": "write_q32_32",
+    "total_instructions": 1
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "motor_to_stream.cpp",
+    "fileloc": 3,
+    "instructions": 56,
+    "loads": {
+      "G": 4,
+      "L": 3
+    },
+    "name": "write_q32_32",
+    "stores": {
+      "L": 11
+    },
+    "total_instructions": 88
+  }
+}

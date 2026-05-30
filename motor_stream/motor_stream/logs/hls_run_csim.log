@@ -1,0 +1,24 @@
+INFO: [HLS 200-2005] Using work_dir C:/FPGA/microblaze_example/motor_stream/motor_stream 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+WARNING: [HLS 200-2001] file not found 'motor_to_steam.h' see [hls] from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(11)
+INFO: [HLS 200-1465] Applying ini 'syn.file=motor_to_stream.cpp' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/FPGA/microblaze_example/motor_stream/motor_to_stream.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=motor_to_steam.h' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(11)
+WARNING: [HLS 200-40] Cannot find design file 'motor_to_steam.h'
+INFO: [HLS 200-1465] Applying ini 'tb.file=make_stream_test.cpp' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding test bench file 'C:/FPGA/microblaze_example/motor_stream/make_stream_test.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.top=make_stream' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(12)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xc7a200tfbv484-2' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7a200t-fbv484-2'
+INFO: [HLS 200-1465] Applying ini 'clock=50ns' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 50ns.
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=1' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(8)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=rtl' from C:/FPGA/microblaze_example/motor_stream/hls_config.cfg(5)
+INFO: [SIM 211-200] Executing Code Analyzer instead of classic HLS C simulation
+INFO: [SIM 211-210] Code Analyzer finished
+INFO: [HLS 200-112] Total CPU user time: 4 seconds. Total CPU system time: 2 seconds. Total elapsed time: 28.695 seconds; peak allocated memory: 259.277 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 36s

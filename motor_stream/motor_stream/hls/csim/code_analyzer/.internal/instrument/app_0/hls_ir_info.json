@@ -1,0 +1,157 @@
+{
+    "top_level_hw_fn_id": 697,
+    "functions": {
+        "200": {
+            "fn_id": 200,
+            "mangled_name": "_GLOBAL__sub_I_make_stream_test.cpp",
+            "fully_qualified_name": "_GLOBAL__sub_I_make_stream_test",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\make_stream_test.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "201": {
+            "fn_id": 201,
+            "mangled_name": "__cxx_global_var_init",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\make_stream_test.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "203": {
+            "fn_id": 203,
+            "mangled_name": "__dtor__ZStL8__ioinit",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "691": {
+            "fn_id": 691,
+            "mangled_name": "_GLOBAL__sub_I_motor_to_stream.cpp",
+            "fully_qualified_name": "_GLOBAL__sub_I_motor_to_stream",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "692": {
+            "fn_id": 692,
+            "mangled_name": "__cxx_global_var_init.2",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "693": {
+            "fn_id": 693,
+            "mangled_name": "__dtor__ZStL8__ioinit.4",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "694": {
+            "fn_id": 694,
+            "mangled_name": "_GLOBAL__sub_I_motor_to_stream.cpp.6",
+            "fully_qualified_name": "_GLOBAL__sub_I_motor_to_stream",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "695": {
+            "fn_id": 695,
+            "mangled_name": "__cxx_global_var_init.7",
+            "fully_qualified_name": "__cxx_global_var_init",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 0,
+                "column": 0
+            }
+        },
+        "696": {
+            "fn_id": 696,
+            "mangled_name": "__dtor__ZStL8__ioinit.9",
+            "fully_qualified_name": "__dtor__ZStL8__ioinit",
+            "is_sys": true,
+            "is_declaration": false,
+            "supports_dataflow": false,
+            "src_loc": {
+                "file": "C:\\Xilinx\\Vitis\\2024.2\\tps\\mingw\\10.0.0\\win64.o\\nt\\include\\c++\\9.5.0\\iostream",
+                "line": 74,
+                "column": 0
+            }
+        },
+        "697": {
+            "fn_id": 697,
+            "mangled_name": "_Z11make_stream8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EES2_S2_S2_S2_S2_S2_S2_RN3hls6streamINS3_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE",
+            "fully_qualified_name": "make_stream",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 26,
+                "column": 1
+            }
+        },
+        "698": {
+            "fn_id": 698,
+            "mangled_name": "_ZL12write_q32_32RN3hls6streamINS_4axisI7ap_uintILi32EELy0ELy0ELy0ELh56ELb0EEELi0EEE8ap_fixedILi64ELi32EL9ap_q_mode5EL9ap_o_mode3ELi0EEb",
+            "fully_qualified_name": "write_q32_32",
+            "is_sys": false,
+            "is_declaration": false,
+            "supports_dataflow": true,
+            "src_loc": {
+                "file": "C:\\FPGA\\microblaze_example\\motor_stream\\motor_to_stream.cpp",
+                "line": 3,
+                "column": 1
+            }
+        },
+        "21": {
+            "fn_id": 21,
+            "mangled_name": "llvm.fpga.fifo.push.s_struct.hls::axis.11s.p0s_struct.hls::axis.11s",
+            "fully_qualified_name": "llvm.fpga.fifo.push.s_struct.hls::axis.11s.p0s_struct.hls::axis.11s",
+            "is_sys": true,
+            "is_declaration": true,
+            "supports_dataflow": false
+        }
+    },
+    "loops": {}
+}

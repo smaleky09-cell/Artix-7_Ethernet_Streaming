@@ -1,0 +1,8 @@
+sv xpm --include "../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/3cbc" --include "../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" \
+"C:/Xilinx/Vivado/2024.2/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
+"C:/Xilinx/Vivado/2024.2/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
