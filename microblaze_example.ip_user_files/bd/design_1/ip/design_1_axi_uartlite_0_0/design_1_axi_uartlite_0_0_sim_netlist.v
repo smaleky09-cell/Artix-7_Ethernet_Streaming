@@ -2,7 +2,7 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Mon May 25 16:08:25 2026
+// Date        : Wed Jun  3 17:25:17 2026
 // Host        : Soroush-Laptop running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim -rename_top design_1_axi_uartlite_0_0 -prefix
 //               design_1_axi_uartlite_0_0_ design_1_axi_uartlite_0_0_sim_netlist.v
@@ -597,7 +597,7 @@ module design_1_axi_uartlite_0_0_axi_lite_ipif
 endmodule
 
 (* C_BAUDRATE = "9600" *) (* C_DATA_BITS = "8" *) (* C_FAMILY = "artix7" *) 
-(* C_ODD_PARITY = "0" *) (* C_S_AXI_ACLK_FREQ_HZ = "125000000" *) (* C_S_AXI_ADDR_WIDTH = "4" *) 
+(* C_ODD_PARITY = "0" *) (* C_S_AXI_ACLK_FREQ_HZ = "100000000" *) (* C_S_AXI_ADDR_WIDTH = "4" *) 
 (* C_S_AXI_DATA_WIDTH = "32" *) (* C_USE_PARITY = "0" *) (* downgradeipidentifiedwarnings = "yes" *) 
 module design_1_axi_uartlite_0_0_axi_uartlite
    (s_axi_aclk,
@@ -797,7 +797,9 @@ module design_1_axi_uartlite_0_0_baudrate
   wire EN_16x_Baud;
   wire [0:0]SR;
   wire [9:0]count;
+  wire \count[2]_i_2_n_0 ;
   wire \count[4]_i_2_n_0 ;
+  wire \count[4]_i_3_n_0 ;
   wire \count[9]_i_2_n_0 ;
   wire [9:0]count_0;
   wire en_16x_Baud;
@@ -806,12 +808,12 @@ module design_1_axi_uartlite_0_0_baudrate
   LUT6 #(
     .INIT(64'h0000000000000001)) 
     EN_16x_Baud_i_1
-       (.I0(count[7]),
-        .I1(count[8]),
-        .I2(count[9]),
-        .I3(\count[9]_i_2_n_0 ),
-        .I4(count[5]),
-        .I5(count[6]),
+       (.I0(\count[9]_i_2_n_0 ),
+        .I1(count[5]),
+        .I2(count[6]),
+        .I3(count[9]),
+        .I4(count[7]),
+        .I5(count[8]),
         .O(EN_16x_Baud));
   FDRE EN_16x_Baud_reg
        (.C(s_axi_aclk),
@@ -819,31 +821,44 @@ module design_1_axi_uartlite_0_0_baudrate
         .D(EN_16x_Baud),
         .Q(en_16x_Baud),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair10" *) 
-  LUT1 #(
-    .INIT(2'h1)) 
-    \count[0]_i_1 
-       (.I0(count[0]),
-        .O(count_0[0]));
   LUT6 #(
-    .INIT(64'hC3C3C3C3C3C3C3C2)) 
+    .INIT(64'h0000FFFF0000FFFE)) 
+    \count[0]_i_1 
+       (.I0(count[3]),
+        .I1(count[4]),
+        .I2(\count[2]_i_2_n_0 ),
+        .I3(count[2]),
+        .I4(count[0]),
+        .I5(count[1]),
+        .O(count_0[0]));
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  LUT2 #(
+    .INIT(4'h9)) 
     \count[1]_i_1 
-       (.I0(count[4]),
+       (.I0(count[1]),
         .I1(count[0]),
-        .I2(count[1]),
-        .I3(\count[4]_i_2_n_0 ),
-        .I4(count[2]),
-        .I5(count[3]),
         .O(count_0[1]));
-  (* SOFT_HLUTNM = "soft_lutpair10" *) 
-  LUT3 #(
-    .INIT(8'hA9)) 
+  LUT6 #(
+    .INIT(64'hE1E1E1E1E1E1E1E0)) 
     \count[2]_i_1 
-       (.I0(count[2]),
+       (.I0(count[1]),
         .I1(count[0]),
-        .I2(count[1]),
+        .I2(count[2]),
+        .I3(\count[2]_i_2_n_0 ),
+        .I4(count[4]),
+        .I5(count[3]),
         .O(count_0[2]));
   (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT5 #(
+    .INIT(32'hFFFFFFFE)) 
+    \count[2]_i_2 
+       (.I0(count[9]),
+        .I1(count[7]),
+        .I2(count[8]),
+        .I3(count[6]),
+        .I4(count[5]),
+        .O(\count[2]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT4 #(
     .INIT(16'hAAA9)) 
     \count[3]_i_1 
@@ -853,33 +868,40 @@ module design_1_axi_uartlite_0_0_baudrate
         .I3(count[2]),
         .O(count_0[3]));
   LUT6 #(
-    .INIT(64'hFFFE0001FFFE0000)) 
+    .INIT(64'hA9A9A9A9A9A9A9A8)) 
     \count[4]_i_1 
-       (.I0(count[3]),
-        .I1(count[1]),
-        .I2(count[0]),
-        .I3(count[2]),
-        .I4(count[4]),
-        .I5(\count[4]_i_2_n_0 ),
+       (.I0(count[4]),
+        .I1(count[3]),
+        .I2(\count[4]_i_2_n_0 ),
+        .I3(\count[4]_i_3_n_0 ),
+        .I4(count[6]),
+        .I5(count[5]),
         .O(count_0[4]));
-  LUT5 #(
-    .INIT(32'hFFFFFFFE)) 
+  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  LUT3 #(
+    .INIT(8'hFE)) 
     \count[4]_i_2 
-       (.I0(count[7]),
-        .I1(count[8]),
+       (.I0(count[1]),
+        .I1(count[0]),
+        .I2(count[2]),
+        .O(\count[4]_i_2_n_0 ));
+  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  LUT3 #(
+    .INIT(8'hFE)) 
+    \count[4]_i_3 
+       (.I0(count[8]),
+        .I1(count[7]),
         .I2(count[9]),
+        .O(\count[4]_i_3_n_0 ));
+  LUT6 #(
+    .INIT(64'hFFFF00000000FFFE)) 
+    \count[5]_i_1 
+       (.I0(count[9]),
+        .I1(count[7]),
+        .I2(count[8]),
         .I3(count[6]),
         .I4(count[5]),
-        .O(\count[4]_i_2_n_0 ));
-  LUT6 #(
-    .INIT(64'hAAAAAAAAAAAAAAA9)) 
-    \count[5]_i_1 
-       (.I0(count[5]),
-        .I1(count[3]),
-        .I2(count[1]),
-        .I3(count[0]),
-        .I4(count[2]),
-        .I5(count[4]),
+        .I5(\count[9]_i_2_n_0 ),
         .O(count_0[5]));
   LUT6 #(
     .INIT(64'hA9A9A9A9A9A9A9A8)) 
@@ -887,48 +909,47 @@ module design_1_axi_uartlite_0_0_baudrate
        (.I0(count[6]),
         .I1(count[5]),
         .I2(\count[9]_i_2_n_0 ),
-        .I3(count[9]),
-        .I4(count[8]),
-        .I5(count[7]),
+        .I3(count[8]),
+        .I4(count[7]),
+        .I5(count[9]),
         .O(count_0[6]));
-  LUT6 #(
-    .INIT(64'hFE01FE01FE01FE00)) 
+  LUT4 #(
+    .INIT(16'hAAA9)) 
     \count[7]_i_1 
+       (.I0(count[7]),
+        .I1(count[6]),
+        .I2(count[5]),
+        .I3(\count[9]_i_2_n_0 ),
+        .O(count_0[7]));
+  LUT6 #(
+    .INIT(64'hFF00FE01FF00FE00)) 
+    \count[8]_i_1 
        (.I0(\count[9]_i_2_n_0 ),
         .I1(count[5]),
         .I2(count[6]),
-        .I3(count[7]),
-        .I4(count[8]),
-        .I5(count[9]),
-        .O(count_0[7]));
-  LUT5 #(
-    .INIT(32'hAAAAAAA9)) 
-    \count[8]_i_1 
-       (.I0(count[8]),
-        .I1(\count[9]_i_2_n_0 ),
-        .I2(count[5]),
-        .I3(count[6]),
+        .I3(count[8]),
         .I4(count[7]),
+        .I5(count[9]),
         .O(count_0[8]));
   LUT6 #(
-    .INIT(64'hFF00FF00FF00FE01)) 
+    .INIT(64'hF0F0F0F0F0F0F0E1)) 
     \count[9]_i_1 
-       (.I0(count[6]),
-        .I1(count[5]),
-        .I2(\count[9]_i_2_n_0 ),
-        .I3(count[9]),
-        .I4(count[8]),
-        .I5(count[7]),
+       (.I0(count[8]),
+        .I1(count[7]),
+        .I2(count[9]),
+        .I3(count[6]),
+        .I4(count[5]),
+        .I5(\count[9]_i_2_n_0 ),
         .O(count_0[9]));
-  (* SOFT_HLUTNM = "soft_lutpair9" *) 
+  (* SOFT_HLUTNM = "soft_lutpair10" *) 
   LUT5 #(
     .INIT(32'hFFFFFFFE)) 
     \count[9]_i_2 
-       (.I0(count[3]),
-        .I1(count[1]),
-        .I2(count[0]),
-        .I3(count[2]),
-        .I4(count[4]),
+       (.I0(count[4]),
+        .I1(count[3]),
+        .I2(count[2]),
+        .I3(count[0]),
+        .I4(count[1]),
         .O(\count[9]_i_2_n_0 ));
   FDRE #(
     .INIT(1'b0)) 
@@ -1037,10 +1058,10 @@ module design_1_axi_uartlite_0_0
     s_axi_rready,
     rx,
     tx);
-  (* x_interface_info = "xilinx.com:signal:clock:1.0 ACLK CLK" *) (* x_interface_mode = "slave ACLK" *) (* x_interface_parameter = "XIL_INTERFACENAME ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET s_axi_aresetn, FREQ_HZ 125000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, INSERT_VIP 0" *) input s_axi_aclk;
+  (* x_interface_info = "xilinx.com:signal:clock:1.0 ACLK CLK" *) (* x_interface_mode = "slave ACLK" *) (* x_interface_parameter = "XIL_INTERFACENAME ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET s_axi_aresetn, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, INSERT_VIP 0" *) input s_axi_aclk;
   (* x_interface_info = "xilinx.com:signal:reset:1.0 ARESETN RST" *) (* x_interface_mode = "slave ARESETN" *) (* x_interface_parameter = "XIL_INTERFACENAME ARESETN, POLARITY ACTIVE_LOW, INSERT_VIP 0" *) input s_axi_aresetn;
   (* x_interface_info = "xilinx.com:signal:interrupt:1.0 INTERRUPT INTERRUPT" *) (* x_interface_mode = "master INTERRUPT" *) (* x_interface_parameter = "XIL_INTERFACENAME INTERRUPT, SENSITIVITY EDGE_RISING, PortWidth 1" *) output interrupt;
-  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S_AXI AWADDR" *) (* x_interface_mode = "slave S_AXI" *) (* x_interface_parameter = "XIL_INTERFACENAME S_AXI, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 125000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 0, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [3:0]s_axi_awaddr;
+  (* x_interface_info = "xilinx.com:interface:aximm:1.0 S_AXI AWADDR" *) (* x_interface_mode = "slave S_AXI" *) (* x_interface_parameter = "XIL_INTERFACENAME S_AXI, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 0, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 2, NUM_WRITE_OUTSTANDING 2, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0" *) input [3:0]s_axi_awaddr;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S_AXI AWVALID" *) input s_axi_awvalid;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S_AXI AWREADY" *) output s_axi_awready;
   (* x_interface_info = "xilinx.com:interface:aximm:1.0 S_AXI WDATA" *) input [31:0]s_axi_wdata;
@@ -1121,7 +1142,7 @@ module design_1_axi_uartlite_0_0
   (* C_DATA_BITS = "8" *) 
   (* C_FAMILY = "artix7" *) 
   (* C_ODD_PARITY = "0" *) 
-  (* C_S_AXI_ACLK_FREQ_HZ = "125000000" *) 
+  (* C_S_AXI_ACLK_FREQ_HZ = "100000000" *) 
   (* C_S_AXI_ADDR_WIDTH = "4" *) 
   (* C_S_AXI_DATA_WIDTH = "32" *) 
   (* C_USE_PARITY = "0" *) 
@@ -1766,7 +1787,7 @@ module design_1_axi_uartlite_0_0_srl_fifo
         .I4(fifo_Read),
         .I5(fifo_wr),
         .O(addr_i_p1[2]));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  (* SOFT_HLUTNM = "soft_lutpair19" *) 
   LUT3 #(
     .INIT(8'h69)) 
     \addr_i[3]_i_1__0 
@@ -1774,7 +1795,7 @@ module design_1_axi_uartlite_0_0_srl_fifo
         .I1(addr_i_reg[3]),
         .I2(addr_i_reg[2]),
         .O(addr_i_p1[3]));
-  (* SOFT_HLUTNM = "soft_lutpair18" *) 
+  (* SOFT_HLUTNM = "soft_lutpair19" *) 
   LUT4 #(
     .INIT(16'h78E1)) 
     \addr_i[4]_i_1__0 
@@ -2092,7 +2113,7 @@ module design_1_axi_uartlite_0_0_srl_fifo_0
         .I4(bus2ip_rdce),
         .I5(fifo_wr),
         .O(addr_i_p1_0[2]));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT3 #(
     .INIT(8'h69)) 
     \addr_i[3]_i_1 
@@ -2100,7 +2121,7 @@ module design_1_axi_uartlite_0_0_srl_fifo_0
         .I1(addr_i_reg[3]),
         .I2(addr_i_reg[2]),
         .O(addr_i_p1_0[3]));
-  (* SOFT_HLUTNM = "soft_lutpair11" *) 
+  (* SOFT_HLUTNM = "soft_lutpair12" *) 
   LUT4 #(
     .INIT(16'h78E1)) 
     \addr_i[4]_i_1 
@@ -2622,7 +2643,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(serial_to_Par[2]),
         .Q(\SERIAL_TO_PARALLEL[2].fifo_din_reg_n_0_[2] ),
         .R(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[3].fifo_din[3]_i_1 
@@ -2637,7 +2658,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(serial_to_Par[3]),
         .Q(\SERIAL_TO_PARALLEL[3].fifo_din_reg_n_0_[3] ),
         .R(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair17" *) 
+  (* SOFT_HLUTNM = "soft_lutpair18" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[4].fifo_din[4]_i_1 
@@ -2652,7 +2673,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(serial_to_Par[4]),
         .Q(\SERIAL_TO_PARALLEL[4].fifo_din_reg_n_0_[4] ),
         .R(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[5].fifo_din[5]_i_1 
@@ -2667,7 +2688,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(serial_to_Par[5]),
         .Q(\SERIAL_TO_PARALLEL[5].fifo_din_reg_n_0_[5] ),
         .R(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair16" *) 
+  (* SOFT_HLUTNM = "soft_lutpair17" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[6].fifo_din[6]_i_1 
@@ -2682,7 +2703,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(serial_to_Par[6]),
         .Q(\SERIAL_TO_PARALLEL[6].fifo_din_reg_n_0_[6] ),
         .R(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[7].fifo_din[7]_i_1 
@@ -2703,7 +2724,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
        (.I0(start_Edge_Detected),
         .I1(s_axi_aresetn),
         .O(\SERIAL_TO_PARALLEL[8].fifo_din[8]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair15" *) 
+  (* SOFT_HLUTNM = "soft_lutpair16" *) 
   LUT4 #(
     .INIT(16'hBA8A)) 
     \SERIAL_TO_PARALLEL[8].fifo_din[8]_i_2 
@@ -2745,7 +2766,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .CLK(s_axi_aclk),
         .D(p_1_out),
         .Q(\data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
   LUT4 #(
     .INIT(16'h4440)) 
     \data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12_i_1 
@@ -2862,7 +2883,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(data_shift_reg_r_8_n_0),
         .Q(data_shift_reg_r_9_n_0),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT4 #(
     .INIT(16'h8000)) 
     fifo_Write_i_1
@@ -2877,7 +2898,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(fifo_Write0),
         .Q(fifo_Write),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
   LUT5 #(
     .INIT(32'h00FF0080)) 
     frame_err_ocrd_i_1
@@ -2996,7 +3017,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .I2(\status_reg_reg[1] ),
         .I3(rx_Frame_Error),
         .O(clr_Status_reg));
-  (* SOFT_HLUTNM = "soft_lutpair12" *) 
+  (* SOFT_HLUTNM = "soft_lutpair13" *) 
   LUT4 #(
     .INIT(16'h4000)) 
     \status_reg[1]_i_2 
@@ -3005,7 +3026,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .I2(stop_Bit_Position_reg_n_0),
         .I3(sample_Point),
         .O(rx_Frame_Error));
-  (* SOFT_HLUTNM = "soft_lutpair14" *) 
+  (* SOFT_HLUTNM = "soft_lutpair15" *) 
   LUT4 #(
     .INIT(16'h38F0)) 
     stop_Bit_Position_i_1
@@ -3020,7 +3041,7 @@ module design_1_axi_uartlite_0_0_uartlite_rx
         .D(stop_Bit_Position_i_1_n_0),
         .Q(stop_Bit_Position_reg_n_0),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair13" *) 
+  (* SOFT_HLUTNM = "soft_lutpair14" *) 
   LUT3 #(
     .INIT(8'hBA)) 
     valid_rx_i_1
@@ -3201,7 +3222,7 @@ module design_1_axi_uartlite_0_0_uartlite_tx
         .D(fifo_Read0),
         .Q(fifo_Read),
         .R(SR));
-  (* SOFT_HLUTNM = "soft_lutpair19" *) 
+  (* SOFT_HLUTNM = "soft_lutpair20" *) 
   LUT5 #(
     .INIT(32'hE1F1F0F0)) 
     \mux_sel[0]_i_1 
@@ -3211,7 +3232,7 @@ module design_1_axi_uartlite_0_0_uartlite_tx
         .I3(tx_DataBits),
         .I4(tx_Data_Enable_reg_n_0),
         .O(\mux_sel[0]_i_1_n_0 ));
-  (* SOFT_HLUTNM = "soft_lutpair19" *) 
+  (* SOFT_HLUTNM = "soft_lutpair20" *) 
   LUT5 #(
     .INIT(32'h99CDCCCC)) 
     \mux_sel[1]_i_1 

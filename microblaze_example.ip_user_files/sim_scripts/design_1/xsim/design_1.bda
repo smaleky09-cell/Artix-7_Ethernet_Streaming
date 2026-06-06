@@ -268,24 +268,6 @@
             },
             "V7": {
                 "VT": "AC",
-                "BA": "0x40C00000",
-                "HA": "0x40C3FFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data",
-                "MX": "/microblaze_0",
-                "MI": "M_AXI_DP",
-                "MS": "SEG_axi_ethernet_0_Reg0",
-                "MV": "xilinx.com:ip:microblaze:11.0",
-                "SX": "/axi_ethernet_0",
-                "SI": "s_axi",
-                "SS": "Reg0",
-                "SV": "xilinx.com:ip:axi_ethernet:8.0",
-                "TM": "data",
-                "TU": "register"
-            },
-            "V8": {
-                "VT": "AC",
                 "BA": "0x41200000",
                 "HA": "0x4120FFFF",
                 "BP": "C_BASEADDR",
@@ -303,7 +285,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V9": {
+            "V8": {
                 "VT": "AC",
                 "BA": "0x41C00000",
                 "HA": "0x41C0FFFF",
@@ -321,157 +303,7 @@
                 "TM": "data",
                 "TU": "register"
             },
-            "V10": {
-                "VT": "AC",
-                "BA": "0x41E00000",
-                "HA": "0x41E0FFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data",
-                "MX": "/microblaze_0",
-                "MI": "M_AXI_DP",
-                "MS": "SEG_axi_ethernet_0_dma_Reg",
-                "MV": "xilinx.com:ip:microblaze:11.0",
-                "SX": "/axi_motor_0_dma",
-                "SI": "S_AXI_LITE",
-                "SS": "Reg",
-                "SV": "xilinx.com:ip:axi_dma:7.1",
-                "TM": "data",
-                "TU": "register"
-            },
-            "V11": {
-                "VT": "AC",
-                "BA": "0x41E10000",
-                "HA": "0x41E1FFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data",
-                "MX": "/microblaze_0",
-                "MI": "M_AXI_DP",
-                "MS": "SEG_axi_motor_0_dma1_Reg",
-                "MV": "xilinx.com:ip:microblaze:11.0",
-                "SX": "/axi_ethernet_0_dma1",
-                "SI": "S_AXI_LITE",
-                "SS": "Reg",
-                "SV": "xilinx.com:ip:axi_dma:7.1",
-                "TM": "data",
-                "TU": "register"
-            },
-            "V12": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_MM2S",
-                "MX": "/axi_ethernet_0_dma1",
-                "MI": "M_AXI_MM2S",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V13": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_S2MM",
-                "MX": "/axi_ethernet_0_dma1",
-                "MI": "M_AXI_S2MM",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V14": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_SG",
-                "MX": "/axi_ethernet_0_dma1",
-                "MI": "M_AXI_SG",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V15": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_MM2S",
-                "MX": "/axi_motor_0_dma",
-                "MI": "M_AXI_MM2S",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V16": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_S2MM",
-                "MX": "/axi_motor_0_dma",
-                "MI": "M_AXI_S2MM",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V17": {
-                "VT": "AC",
-                "BA": "0x80000000",
-                "HA": "0x9FFFFFFF",
-                "BP": "C_BASEADDR",
-                "HP": "C_HIGHADDR",
-                "MA": "Data_SG",
-                "MX": "/axi_motor_0_dma",
-                "MI": "M_AXI_SG",
-                "MS": "SEG_mig_7series_1_memaddr",
-                "MV": "xilinx.com:ip:axi_dma:7.1",
-                "SX": "/mig_7series_1",
-                "SI": "S_AXI",
-                "MM": "memmap",
-                "SS": "memaddr",
-                "SV": "xilinx.com:ip:mig_7series:4.2",
-                "TM": "both",
-                "TU": "memory"
-            },
-            "V18": {
+            "V9": {
                 "VT": "AC",
                 "BA": "0x80000000",
                 "HA": "0x9FFFFFFF",
@@ -490,7 +322,7 @@
                 "TM": "data",
                 "TU": "memory"
             },
-            "V19": {
+            "V10": {
                 "VT": "AC",
                 "BA": "0x80000000",
                 "HA": "0x9FFFFFFF",
@@ -556,51 +388,6 @@
             },
             {
                 "src": "V10",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V11",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V12",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V13",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V14",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V15",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V16",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V17",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V18",
-                "trg": "V2",
-                "EH": "2"
-            },
-            {
-                "src": "V19",
                 "trg": "V2",
                 "EH": "2"
             }

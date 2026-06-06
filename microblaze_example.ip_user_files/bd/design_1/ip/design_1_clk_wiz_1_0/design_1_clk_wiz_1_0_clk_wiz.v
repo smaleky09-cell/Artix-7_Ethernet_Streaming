@@ -54,8 +54,7 @@
 //   Clock     Freq (MHz)  (degrees)    (%)     Jitter (ps)  Error (ps)
 //----------------------------------------------------------------------------
 // clk_200m__200.00000______0.000______50.0______142.107____164.985
-// _clk_111__111.11111______0.000______50.0______158.251____164.985
-// _gtx_clk__125.00000______0.000______50.0______154.207____164.985
+// clk_100m__100.00000______0.000______50.0______162.035____164.985
 //
 //----------------------------------------------------------------------------
 // Input Clock   Freq (MHz)    Input Jitter (UI)
@@ -69,10 +68,9 @@ module design_1_clk_wiz_1_0_clk_wiz
  (// Clock in ports
   // Clock out ports
   output        clk_200m,
-  output        clk_111,
-  output        gtx_clk,
+  output        clk_100m,
   // Status and control signals
-  input         reset,
+  input         resetn,
   output        locked,
   input         clk_in1
  );
@@ -96,7 +94,7 @@ wire clk_in2_design_1_clk_wiz_1_0;
   //    * Unused outputs are labeled unused
 
   wire        clk_200m_design_1_clk_wiz_1_0;
-  wire        clk_111_design_1_clk_wiz_1_0;
+  wire        clk_100m_design_1_clk_wiz_1_0;
   wire        gtx_clk_design_1_clk_wiz_1_0;
   wire        clk_out4_design_1_clk_wiz_1_0;
   wire        clk_out5_design_1_clk_wiz_1_0;
@@ -112,6 +110,7 @@ wire clk_in2_design_1_clk_wiz_1_0;
   wire        clkfboutb_unused;
     wire clkout0b_unused;
    wire clkout1b_unused;
+   wire clkout2_unused;
    wire clkout2b_unused;
    wire clkout3_unused;
    wire clkout3b_unused;
@@ -135,14 +134,10 @@ wire clk_in2_design_1_clk_wiz_1_0;
     .CLKOUT0_PHASE        (0.000),
     .CLKOUT0_DUTY_CYCLE   (0.500),
     .CLKOUT0_USE_FINE_PS  ("FALSE"),
-    .CLKOUT1_DIVIDE       (9),
+    .CLKOUT1_DIVIDE       (10),
     .CLKOUT1_PHASE        (0.000),
     .CLKOUT1_DUTY_CYCLE   (0.500),
     .CLKOUT1_USE_FINE_PS  ("FALSE"),
-    .CLKOUT2_DIVIDE       (8),
-    .CLKOUT2_PHASE        (0.000),
-    .CLKOUT2_DUTY_CYCLE   (0.500),
-    .CLKOUT2_USE_FINE_PS  ("FALSE"),
     .CLKIN1_PERIOD        (20.000))
   mmcm_adv_inst
     // Output clocks
@@ -151,9 +146,9 @@ wire clk_in2_design_1_clk_wiz_1_0;
     .CLKFBOUTB           (clkfboutb_unused),
     .CLKOUT0             (clk_200m_design_1_clk_wiz_1_0),
     .CLKOUT0B            (clkout0b_unused),
-    .CLKOUT1             (clk_111_design_1_clk_wiz_1_0),
+    .CLKOUT1             (clk_100m_design_1_clk_wiz_1_0),
     .CLKOUT1B            (clkout1b_unused),
-    .CLKOUT2             (gtx_clk_design_1_clk_wiz_1_0),
+    .CLKOUT2             (clkout2_unused),
     .CLKOUT2B            (clkout2b_unused),
     .CLKOUT3             (clkout3_unused),
     .CLKOUT3B            (clkout3b_unused),
@@ -185,7 +180,7 @@ wire clk_in2_design_1_clk_wiz_1_0;
     .CLKFBSTOPPED        (clkfbstopped_unused),
     .PWRDWN              (1'b0),
     .RST                 (reset_high));
-  assign reset_high = reset; 
+  assign reset_high = ~resetn; 
 
   assign locked = locked_int;
 // Clock Monitor clock assigning
@@ -208,12 +203,8 @@ wire clk_in2_design_1_clk_wiz_1_0;
 
 
   BUFG clkout2_buf
-   (.O   (clk_111),
-    .I   (clk_111_design_1_clk_wiz_1_0));
-
-  BUFG clkout3_buf
-   (.O   (gtx_clk),
-    .I   (gtx_clk_design_1_clk_wiz_1_0));
+   (.O   (clk_100m),
+    .I   (clk_100m_design_1_clk_wiz_1_0));
 
 
 

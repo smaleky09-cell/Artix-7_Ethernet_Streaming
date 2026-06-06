@@ -61,14 +61,11 @@
 // INCLUDE_TAG_END ------  End cut for INTERFACE INSTANTIATION Include  ------
 
 // INTF_TAG     ------ Begin cut for INTERFACE INSTANTIATION Template ------
-vivado_axis_v1_0 #(.TDATA_NUM_BYTES(4), .TDEST_WIDTH(0), .TID_WIDTH(0), .TUSER_WIDTH(0)) motor_S_AXIS_S2MM();
-vivado_axis_v1_0 #(.TDATA_NUM_BYTES(4), .TDEST_WIDTH(0), .TID_WIDTH(0), .TUSER_WIDTH(0)) motor_M_AXIS_MM2S();
+
 // INTF_TAG_END ------  End cut for INTERFACE INSTANTIATION Template  ------
 
 // INST_TAG     ------ Begin cut for WRAPPER INSTANTIATION Template ------
 design_1_sv your_instance_name (
-  .motor_S_AXIS_S2MM(motor_S_AXIS_S2MM.slave), // vivado_axis_v1_0.slave motor_S_AXIS_S2MM
-  .motor_M_AXIS_MM2S(motor_M_AXIS_MM2S.master), // vivado_axis_v1_0.master motor_M_AXIS_MM2S
   .DDR3_dq(DDR3_dq), // inout wire [15:0] DDR3_dq
   .DDR3_dqs_p(DDR3_dqs_p), // inout wire [1:0] DDR3_dqs_p
   .DDR3_dqs_n(DDR3_dqs_n), // inout wire [1:0] DDR3_dqs_n
@@ -85,27 +82,9 @@ design_1_sv your_instance_name (
   .DDR3_odt(DDR3_odt), // output wire [0:0] DDR3_odt
   .uart_rtl_0_rxd(uart_rtl_0_rxd), // input wire uart_rtl_0_rxd
   .uart_rtl_0_txd(uart_rtl_0_txd), // output wire uart_rtl_0_txd
-  .rgmii_rtl_0_rd(rgmii_rtl_0_rd), // input wire [3:0] rgmii_rtl_0_rd
-  .rgmii_rtl_0_rx_ctl(rgmii_rtl_0_rx_ctl), // input wire rgmii_rtl_0_rx_ctl
-  .rgmii_rtl_0_rxc(rgmii_rtl_0_rxc), // input wire rgmii_rtl_0_rxc
-  .rgmii_rtl_0_td(rgmii_rtl_0_td), // output wire [3:0] rgmii_rtl_0_td
-  .rgmii_rtl_0_tx_ctl(rgmii_rtl_0_tx_ctl), // output wire rgmii_rtl_0_tx_ctl
-  .rgmii_rtl_0_txc(rgmii_rtl_0_txc), // output wire rgmii_rtl_0_txc
-  .mdio_rtl_0_mdc(mdio_rtl_0_mdc), // output wire mdio_rtl_0_mdc
-  .mdio_rtl_0_mdio_i(mdio_rtl_0_mdio_i), // input wire mdio_rtl_0_mdio_i
-  .mdio_rtl_0_mdio_o(mdio_rtl_0_mdio_o), // output wire mdio_rtl_0_mdio_o
-  .mdio_rtl_0_mdio_t(mdio_rtl_0_mdio_t), // output wire mdio_rtl_0_mdio_t
   .reset_rtl_0(reset_rtl_0), // input wire reset_rtl_0
   .gpio_io_o(gpio_io_o), // output wire [1:0] gpio_io_o
-  .clk_50MHz(clk_50MHz), // input wire clk_50MHz
-  .DDR_CAL_DONE(DDR_CAL_DONE), // output wire DDR_CAL_DONE
-  .clk_axi(clk_axi), // output wire clk_axi
-  .gtlx_clk90(gtlx_clk90), // output wire gtlx_clk90
-  .peripheral_aresetn(peripheral_aresetn), // output wire [0:0] peripheral_aresetn
-  .motor_mm2s_prmry_reset_out_n(motor_mm2s_prmry_reset_out_n), // output wire motor_mm2s_prmry_reset_out_n
-  .reset_rtl_0_0(reset_rtl_0_0), // output wire [0:0] reset_rtl_0_0
-  .ethernet0_s_axis_txc_tvalid(ethernet0_s_axis_txc_tvalid), // input wire ethernet0_s_axis_txc_tvalid
-  .motor_s2mm_prmry_reset_out_n(motor_s2mm_prmry_reset_out_n) // output wire motor_s2mm_prmry_reset_out_n
+  .clk_50MHz(clk_50MHz) // input wire clk_50MHz
 );
 // INST_TAG_END ------  End cut for WRAPPER INSTANTIATION Template  ------
 

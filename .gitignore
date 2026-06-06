@@ -8,6 +8,8 @@
 
 #Ignore logs folder and log files
 /logs
+/microblaze_example.runs
+/microblaze_example.sim
 .log
 
 #Ignore lock files

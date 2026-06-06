@@ -2,7 +2,7 @@
 -- Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
--- Date        : Mon May 25 16:08:25 2026
+-- Date        : Wed Jun  3 17:25:17 2026
 -- Host        : Soroush-Laptop running 64-bit major release  (build 9200)
 -- Command     : write_vhdl -force -mode funcsim -rename_top design_1_axi_uartlite_0_0 -prefix
 --               design_1_axi_uartlite_0_0_ design_1_axi_uartlite_0_0_sim_netlist.vhdl
@@ -26,26 +26,30 @@ end design_1_axi_uartlite_0_0_baudrate;
 architecture STRUCTURE of design_1_axi_uartlite_0_0_baudrate is
   signal \^en_16x_baud\ : STD_LOGIC;
   signal count : STD_LOGIC_VECTOR ( 9 downto 0 );
+  signal \count[2]_i_2_n_0\ : STD_LOGIC;
   signal \count[4]_i_2_n_0\ : STD_LOGIC;
+  signal \count[4]_i_3_n_0\ : STD_LOGIC;
   signal \count[9]_i_2_n_0\ : STD_LOGIC;
   signal count_0 : STD_LOGIC_VECTOR ( 9 downto 0 );
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \count[0]_i_1\ : label is "soft_lutpair10";
-  attribute SOFT_HLUTNM of \count[2]_i_1\ : label is "soft_lutpair10";
-  attribute SOFT_HLUTNM of \count[3]_i_1\ : label is "soft_lutpair9";
-  attribute SOFT_HLUTNM of \count[9]_i_2\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \count[1]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \count[2]_i_2\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \count[3]_i_1\ : label is "soft_lutpair10";
+  attribute SOFT_HLUTNM of \count[4]_i_2\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \count[4]_i_3\ : label is "soft_lutpair9";
+  attribute SOFT_HLUTNM of \count[9]_i_2\ : label is "soft_lutpair10";
 begin
 EN_16x_Baud_i_1: unisim.vcomponents.LUT6
     generic map(
       INIT => X"0000000000000001"
     )
         port map (
-      I0 => count(7),
-      I1 => count(8),
-      I2 => count(9),
-      I3 => \count[9]_i_2_n_0\,
-      I4 => count(5),
-      I5 => count(6),
+      I0 => \count[9]_i_2_n_0\,
+      I1 => count(5),
+      I2 => count(6),
+      I3 => count(9),
+      I4 => count(7),
+      I5 => count(8),
       O => \^en_16x_baud\
     );
 EN_16x_Baud_reg: unisim.vcomponents.FDRE
@@ -56,36 +60,52 @@ EN_16x_Baud_reg: unisim.vcomponents.FDRE
       Q => en_16x_Baud,
       R => SR(0)
     );
-\count[0]_i_1\: unisim.vcomponents.LUT1
+\count[0]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"1"
+      INIT => X"0000FFFF0000FFFE"
     )
         port map (
-      I0 => count(0),
+      I0 => count(3),
+      I1 => count(4),
+      I2 => \count[2]_i_2_n_0\,
+      I3 => count(2),
+      I4 => count(0),
+      I5 => count(1),
       O => count_0(0)
     );
-\count[1]_i_1\: unisim.vcomponents.LUT6
+\count[1]_i_1\: unisim.vcomponents.LUT2
     generic map(
-      INIT => X"C3C3C3C3C3C3C3C2"
+      INIT => X"9"
     )
         port map (
-      I0 => count(4),
+      I0 => count(1),
       I1 => count(0),
-      I2 => count(1),
-      I3 => \count[4]_i_2_n_0\,
-      I4 => count(2),
-      I5 => count(3),
       O => count_0(1)
     );
-\count[2]_i_1\: unisim.vcomponents.LUT3
+\count[2]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"A9"
+      INIT => X"E1E1E1E1E1E1E1E0"
     )
         port map (
-      I0 => count(2),
+      I0 => count(1),
       I1 => count(0),
-      I2 => count(1),
+      I2 => count(2),
+      I3 => \count[2]_i_2_n_0\,
+      I4 => count(4),
+      I5 => count(3),
       O => count_0(2)
+    );
+\count[2]_i_2\: unisim.vcomponents.LUT5
+    generic map(
+      INIT => X"FFFFFFFE"
+    )
+        port map (
+      I0 => count(9),
+      I1 => count(7),
+      I2 => count(8),
+      I3 => count(6),
+      I4 => count(5),
+      O => \count[2]_i_2_n_0\
     );
 \count[3]_i_1\: unisim.vcomponents.LUT4
     generic map(
@@ -100,40 +120,48 @@ EN_16x_Baud_reg: unisim.vcomponents.FDRE
     );
 \count[4]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"FFFE0001FFFE0000"
+      INIT => X"A9A9A9A9A9A9A9A8"
     )
         port map (
-      I0 => count(3),
-      I1 => count(1),
-      I2 => count(0),
-      I3 => count(2),
-      I4 => count(4),
-      I5 => \count[4]_i_2_n_0\,
+      I0 => count(4),
+      I1 => count(3),
+      I2 => \count[4]_i_2_n_0\,
+      I3 => \count[4]_i_3_n_0\,
+      I4 => count(6),
+      I5 => count(5),
       O => count_0(4)
     );
-\count[4]_i_2\: unisim.vcomponents.LUT5
+\count[4]_i_2\: unisim.vcomponents.LUT3
     generic map(
-      INIT => X"FFFFFFFE"
+      INIT => X"FE"
     )
         port map (
-      I0 => count(7),
-      I1 => count(8),
-      I2 => count(9),
-      I3 => count(6),
-      I4 => count(5),
+      I0 => count(1),
+      I1 => count(0),
+      I2 => count(2),
       O => \count[4]_i_2_n_0\
+    );
+\count[4]_i_3\: unisim.vcomponents.LUT3
+    generic map(
+      INIT => X"FE"
+    )
+        port map (
+      I0 => count(8),
+      I1 => count(7),
+      I2 => count(9),
+      O => \count[4]_i_3_n_0\
     );
 \count[5]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"AAAAAAAAAAAAAAA9"
+      INIT => X"FFFF00000000FFFE"
     )
         port map (
-      I0 => count(5),
-      I1 => count(3),
-      I2 => count(1),
-      I3 => count(0),
-      I4 => count(2),
-      I5 => count(4),
+      I0 => count(9),
+      I1 => count(7),
+      I2 => count(8),
+      I3 => count(6),
+      I4 => count(5),
+      I5 => \count[9]_i_2_n_0\,
       O => count_0(5)
     );
 \count[6]_i_1\: unisim.vcomponents.LUT6
@@ -144,47 +172,46 @@ EN_16x_Baud_reg: unisim.vcomponents.FDRE
       I0 => count(6),
       I1 => count(5),
       I2 => \count[9]_i_2_n_0\,
-      I3 => count(9),
-      I4 => count(8),
-      I5 => count(7),
+      I3 => count(8),
+      I4 => count(7),
+      I5 => count(9),
       O => count_0(6)
     );
-\count[7]_i_1\: unisim.vcomponents.LUT6
+\count[7]_i_1\: unisim.vcomponents.LUT4
     generic map(
-      INIT => X"FE01FE01FE01FE00"
+      INIT => X"AAA9"
+    )
+        port map (
+      I0 => count(7),
+      I1 => count(6),
+      I2 => count(5),
+      I3 => \count[9]_i_2_n_0\,
+      O => count_0(7)
+    );
+\count[8]_i_1\: unisim.vcomponents.LUT6
+    generic map(
+      INIT => X"FF00FE01FF00FE00"
     )
         port map (
       I0 => \count[9]_i_2_n_0\,
       I1 => count(5),
       I2 => count(6),
-      I3 => count(7),
-      I4 => count(8),
-      I5 => count(9),
-      O => count_0(7)
-    );
-\count[8]_i_1\: unisim.vcomponents.LUT5
-    generic map(
-      INIT => X"AAAAAAA9"
-    )
-        port map (
-      I0 => count(8),
-      I1 => \count[9]_i_2_n_0\,
-      I2 => count(5),
-      I3 => count(6),
+      I3 => count(8),
       I4 => count(7),
+      I5 => count(9),
       O => count_0(8)
     );
 \count[9]_i_1\: unisim.vcomponents.LUT6
     generic map(
-      INIT => X"FF00FF00FF00FE01"
+      INIT => X"F0F0F0F0F0F0F0E1"
     )
         port map (
-      I0 => count(6),
-      I1 => count(5),
-      I2 => \count[9]_i_2_n_0\,
-      I3 => count(9),
-      I4 => count(8),
-      I5 => count(7),
+      I0 => count(8),
+      I1 => count(7),
+      I2 => count(9),
+      I3 => count(6),
+      I4 => count(5),
+      I5 => \count[9]_i_2_n_0\,
       O => count_0(9)
     );
 \count[9]_i_2\: unisim.vcomponents.LUT5
@@ -192,11 +219,11 @@ EN_16x_Baud_reg: unisim.vcomponents.FDRE
       INIT => X"FFFFFFFE"
     )
         port map (
-      I0 => count(3),
-      I1 => count(1),
-      I2 => count(0),
-      I3 => count(2),
-      I4 => count(4),
+      I0 => count(4),
+      I1 => count(3),
+      I2 => count(2),
+      I3 => count(0),
+      I4 => count(1),
       O => \count[9]_i_2_n_0\
     );
 \count_reg[0]\: unisim.vcomponents.FDRE
@@ -406,8 +433,8 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0_srl_fifo is
   signal mux_4567 : STD_LOGIC;
   signal \^tx_buffer_full\ : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \addr_i[3]_i_1__0\ : label is "soft_lutpair18";
-  attribute SOFT_HLUTNM of \addr_i[4]_i_1__0\ : label is "soft_lutpair18";
+  attribute SOFT_HLUTNM of \addr_i[3]_i_1__0\ : label is "soft_lutpair19";
+  attribute SOFT_HLUTNM of \addr_i[4]_i_1__0\ : label is "soft_lutpair19";
   attribute srl_bus_name : string;
   attribute srl_bus_name of \data_reg[15][0]_srl16\ : label is "U0/\UARTLITE_CORE_I/UARTLITE_TX_I/SRL_FIFO_I/data_reg[15] ";
   attribute srl_name : string;
@@ -792,8 +819,8 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0_srl_fifo_0 is
   signal fifo_full_p1 : STD_LOGIC;
   signal fifo_wr : STD_LOGIC;
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \addr_i[3]_i_1\ : label is "soft_lutpair11";
-  attribute SOFT_HLUTNM of \addr_i[4]_i_1\ : label is "soft_lutpair11";
+  attribute SOFT_HLUTNM of \addr_i[3]_i_1\ : label is "soft_lutpair12";
+  attribute SOFT_HLUTNM of \addr_i[4]_i_1\ : label is "soft_lutpair12";
   attribute srl_bus_name : string;
   attribute srl_bus_name of \data_reg[15][0]_srl16\ : label is "U0/\UARTLITE_CORE_I/UARTLITE_RX_I/SRL_FIFO_I/data_reg[15] ";
   attribute srl_name : string;
@@ -1777,22 +1804,22 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0_uartlite_rx is
   attribute XPM_MODULE : string;
   attribute XPM_MODULE of INPUT_DOUBLE_REGS3 : label is "TRUE";
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[3].fifo_din[3]_i_1\ : label is "soft_lutpair17";
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[4].fifo_din[4]_i_1\ : label is "soft_lutpair17";
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[5].fifo_din[5]_i_1\ : label is "soft_lutpair16";
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[6].fifo_din[6]_i_1\ : label is "soft_lutpair16";
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[7].fifo_din[7]_i_1\ : label is "soft_lutpair15";
-  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[8].fifo_din[8]_i_2\ : label is "soft_lutpair15";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[3].fifo_din[3]_i_1\ : label is "soft_lutpair18";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[4].fifo_din[4]_i_1\ : label is "soft_lutpair18";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[5].fifo_din[5]_i_1\ : label is "soft_lutpair17";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[6].fifo_din[6]_i_1\ : label is "soft_lutpair17";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[7].fifo_din[7]_i_1\ : label is "soft_lutpair16";
+  attribute SOFT_HLUTNM of \SERIAL_TO_PARALLEL[8].fifo_din[8]_i_2\ : label is "soft_lutpair16";
   attribute srl_bus_name : string;
   attribute srl_bus_name of \data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12\ : label is "U0/\UARTLITE_CORE_I/UARTLITE_RX_I/data_shift_reg ";
   attribute srl_name : string;
   attribute srl_name of \data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12\ : label is "U0/\UARTLITE_CORE_I/UARTLITE_RX_I/data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12 ";
-  attribute SOFT_HLUTNM of \data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12_i_1\ : label is "soft_lutpair13";
-  attribute SOFT_HLUTNM of fifo_Write_i_1 : label is "soft_lutpair14";
-  attribute SOFT_HLUTNM of frame_err_ocrd_i_1 : label is "soft_lutpair12";
-  attribute SOFT_HLUTNM of \status_reg[1]_i_2\ : label is "soft_lutpair12";
-  attribute SOFT_HLUTNM of stop_Bit_Position_i_1 : label is "soft_lutpair14";
-  attribute SOFT_HLUTNM of valid_rx_i_1 : label is "soft_lutpair13";
+  attribute SOFT_HLUTNM of \data_shift_reg[13]_srl14___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_12_i_1\ : label is "soft_lutpair14";
+  attribute SOFT_HLUTNM of fifo_Write_i_1 : label is "soft_lutpair15";
+  attribute SOFT_HLUTNM of frame_err_ocrd_i_1 : label is "soft_lutpair13";
+  attribute SOFT_HLUTNM of \status_reg[1]_i_2\ : label is "soft_lutpair13";
+  attribute SOFT_HLUTNM of stop_Bit_Position_i_1 : label is "soft_lutpair15";
+  attribute SOFT_HLUTNM of valid_rx_i_1 : label is "soft_lutpair14";
 begin
   SR(0) <= \^sr\(0);
   data_shift_reg_r_12_0 <= \^data_shift_reg_r_12_0\;
@@ -2446,8 +2473,8 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0_uartlite_tx is
   attribute srl_name : string;
   attribute srl_name of \data_shift_reg[13]_srl13___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_11\ : label is "U0/\UARTLITE_CORE_I/UARTLITE_TX_I/data_shift_reg[13]_srl13___UARTLITE_CORE_I_UARTLITE_RX_I_data_shift_reg_r_11 ";
   attribute SOFT_HLUTNM : string;
-  attribute SOFT_HLUTNM of \mux_sel[0]_i_1\ : label is "soft_lutpair19";
-  attribute SOFT_HLUTNM of \mux_sel[1]_i_1\ : label is "soft_lutpair19";
+  attribute SOFT_HLUTNM of \mux_sel[0]_i_1\ : label is "soft_lutpair20";
+  attribute SOFT_HLUTNM of \mux_sel[1]_i_1\ : label is "soft_lutpair20";
 begin
 SRL_FIFO_I: entity work.design_1_axi_uartlite_0_0_srl_fifo
      port map (
@@ -3423,7 +3450,7 @@ entity design_1_axi_uartlite_0_0_axi_uartlite is
   attribute C_ODD_PARITY : integer;
   attribute C_ODD_PARITY of design_1_axi_uartlite_0_0_axi_uartlite : entity is 0;
   attribute C_S_AXI_ACLK_FREQ_HZ : integer;
-  attribute C_S_AXI_ACLK_FREQ_HZ of design_1_axi_uartlite_0_0_axi_uartlite : entity is 125000000;
+  attribute C_S_AXI_ACLK_FREQ_HZ of design_1_axi_uartlite_0_0_axi_uartlite : entity is 100000000;
   attribute C_S_AXI_ADDR_WIDTH : integer;
   attribute C_S_AXI_ADDR_WIDTH of design_1_axi_uartlite_0_0_axi_uartlite : entity is 4;
   attribute C_S_AXI_DATA_WIDTH : integer;
@@ -3637,7 +3664,7 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0 is
   attribute C_ODD_PARITY : integer;
   attribute C_ODD_PARITY of U0 : label is 0;
   attribute C_S_AXI_ACLK_FREQ_HZ : integer;
-  attribute C_S_AXI_ACLK_FREQ_HZ of U0 : label is 125000000;
+  attribute C_S_AXI_ACLK_FREQ_HZ of U0 : label is 100000000;
   attribute C_S_AXI_ADDR_WIDTH : integer;
   attribute C_S_AXI_ADDR_WIDTH of U0 : label is 4;
   attribute C_S_AXI_DATA_WIDTH : integer;
@@ -3656,7 +3683,7 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0 is
   attribute x_interface_parameter of rx : signal is "XIL_INTERFACENAME UART, BOARD.ASSOCIATED_PARAM UARTLITE_BOARD_INTERFACE";
   attribute x_interface_info of s_axi_aclk : signal is "xilinx.com:signal:clock:1.0 ACLK CLK";
   attribute x_interface_mode of s_axi_aclk : signal is "slave ACLK";
-  attribute x_interface_parameter of s_axi_aclk : signal is "XIL_INTERFACENAME ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET s_axi_aresetn, FREQ_HZ 125000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, INSERT_VIP 0";
+  attribute x_interface_parameter of s_axi_aclk : signal is "XIL_INTERFACENAME ACLK, ASSOCIATED_BUSIF S_AXI, ASSOCIATED_RESET s_axi_aresetn, FREQ_HZ 100000000, FREQ_TOLERANCE_HZ 0, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, INSERT_VIP 0";
   attribute x_interface_info of s_axi_aresetn : signal is "xilinx.com:signal:reset:1.0 ARESETN RST";
   attribute x_interface_mode of s_axi_aresetn : signal is "slave ARESETN";
   attribute x_interface_parameter of s_axi_aresetn : signal is "XIL_INTERFACENAME ARESETN, POLARITY ACTIVE_LOW, INSERT_VIP 0";
@@ -3674,7 +3701,7 @@ architecture STRUCTURE of design_1_axi_uartlite_0_0 is
   attribute x_interface_info of s_axi_araddr : signal is "xilinx.com:interface:aximm:1.0 S_AXI ARADDR";
   attribute x_interface_info of s_axi_awaddr : signal is "xilinx.com:interface:aximm:1.0 S_AXI AWADDR";
   attribute x_interface_mode of s_axi_awaddr : signal is "slave S_AXI";
-  attribute x_interface_parameter of s_axi_awaddr : signal is "XIL_INTERFACENAME S_AXI, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 125000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 0, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 1, NUM_WRITE_OUTSTANDING 1, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
+  attribute x_interface_parameter of s_axi_awaddr : signal is "XIL_INTERFACENAME S_AXI, DATA_WIDTH 32, PROTOCOL AXI4LITE, FREQ_HZ 100000000, ID_WIDTH 0, ADDR_WIDTH 4, AWUSER_WIDTH 0, ARUSER_WIDTH 0, WUSER_WIDTH 0, RUSER_WIDTH 0, BUSER_WIDTH 0, READ_WRITE_MODE READ_WRITE, HAS_BURST 0, HAS_LOCK 0, HAS_PROT 0, HAS_CACHE 0, HAS_QOS 0, HAS_REGION 0, HAS_WSTRB 1, HAS_BRESP 1, HAS_RRESP 1, SUPPORTS_NARROW_BURST 0, NUM_READ_OUTSTANDING 2, NUM_WRITE_OUTSTANDING 2, MAX_BURST_LENGTH 1, PHASE 0.0, CLK_DOMAIN /clk_wiz_1_clk_out1, NUM_READ_THREADS 1, NUM_WRITE_THREADS 1, RUSER_BITS_PER_BYTE 0, WUSER_BITS_PER_BYTE 0, INSERT_VIP 0";
   attribute x_interface_info of s_axi_bresp : signal is "xilinx.com:interface:aximm:1.0 S_AXI BRESP";
   attribute x_interface_info of s_axi_rdata : signal is "xilinx.com:interface:aximm:1.0 S_AXI RDATA";
   attribute x_interface_info of s_axi_rresp : signal is "xilinx.com:interface:aximm:1.0 S_AXI RRESP";

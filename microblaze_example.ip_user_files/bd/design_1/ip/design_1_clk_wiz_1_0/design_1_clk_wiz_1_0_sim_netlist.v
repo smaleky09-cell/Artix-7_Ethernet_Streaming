@@ -2,7 +2,7 @@
 // Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
 // --------------------------------------------------------------------------------
 // Tool Version: Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
-// Date        : Mon May 25 16:11:13 2026
+// Date        : Sat Jun  6 11:14:23 2026
 // Host        : Soroush-Laptop running 64-bit major release  (build 9200)
 // Command     : write_verilog -force -mode funcsim -rename_top design_1_clk_wiz_1_0 -prefix
 //               design_1_clk_wiz_1_0_ design_1_clk_wiz_1_0_sim_netlist.v
@@ -16,65 +16,59 @@
 (* NotValidForBitStream *)
 module design_1_clk_wiz_1_0
    (clk_200m,
-    clk_111,
-    gtx_clk,
-    reset,
+    clk_100m,
+    resetn,
     locked,
     clk_in1);
   output clk_200m;
-  output clk_111;
-  output gtx_clk;
-  input reset;
+  output clk_100m;
+  input resetn;
   output locked;
   input clk_in1;
 
-  wire clk_111;
+  wire clk_100m;
   wire clk_200m;
   (* IBUF_LOW_PWR *) wire clk_in1;
-  wire gtx_clk;
   wire locked;
-  wire reset;
+  wire resetn;
 
   design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz inst
-       (.clk_111(clk_111),
+       (.clk_100m(clk_100m),
         .clk_200m(clk_200m),
         .clk_in1(clk_in1),
-        .gtx_clk(gtx_clk),
         .locked(locked),
-        .reset(reset));
+        .resetn(resetn));
 endmodule
 
 module design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz
    (clk_200m,
-    clk_111,
-    gtx_clk,
-    reset,
+    clk_100m,
+    resetn,
     locked,
     clk_in1);
   output clk_200m;
-  output clk_111;
-  output gtx_clk;
-  input reset;
+  output clk_100m;
+  input resetn;
   output locked;
   input clk_in1;
 
-  wire clk_111;
-  wire clk_111_design_1_clk_wiz_1_0;
+  wire clk_100m;
+  wire clk_100m_design_1_clk_wiz_1_0;
   wire clk_200m;
   wire clk_200m_design_1_clk_wiz_1_0;
   wire clk_in1;
   wire clk_in1_design_1_clk_wiz_1_0;
   wire clkfbout_buf_design_1_clk_wiz_1_0;
   wire clkfbout_design_1_clk_wiz_1_0;
-  wire gtx_clk;
-  wire gtx_clk_design_1_clk_wiz_1_0;
   wire locked;
-  wire reset;
+  wire reset_high;
+  wire resetn;
   wire NLW_mmcm_adv_inst_CLKFBOUTB_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKFBSTOPPED_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKINSTOPPED_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT0B_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT1B_UNCONNECTED;
+  wire NLW_mmcm_adv_inst_CLKOUT2_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT2B_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT3_UNCONNECTED;
   wire NLW_mmcm_adv_inst_CLKOUT3B_UNCONNECTED;
@@ -104,12 +98,8 @@ module design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz
         .O(clk_200m));
   (* BOX_TYPE = "PRIMITIVE" *) 
   BUFG clkout2_buf
-       (.I(clk_111_design_1_clk_wiz_1_0),
-        .O(clk_111));
-  (* BOX_TYPE = "PRIMITIVE" *) 
-  BUFG clkout3_buf
-       (.I(gtx_clk_design_1_clk_wiz_1_0),
-        .O(gtx_clk));
+       (.I(clk_100m_design_1_clk_wiz_1_0),
+        .O(clk_100m));
   (* BOX_TYPE = "PRIMITIVE" *) 
   MMCME2_ADV #(
     .BANDWIDTH("OPTIMIZED"),
@@ -122,11 +112,11 @@ module design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz
     .CLKOUT0_DUTY_CYCLE(0.500000),
     .CLKOUT0_PHASE(0.000000),
     .CLKOUT0_USE_FINE_PS("FALSE"),
-    .CLKOUT1_DIVIDE(9),
+    .CLKOUT1_DIVIDE(10),
     .CLKOUT1_DUTY_CYCLE(0.500000),
     .CLKOUT1_PHASE(0.000000),
     .CLKOUT1_USE_FINE_PS("FALSE"),
-    .CLKOUT2_DIVIDE(8),
+    .CLKOUT2_DIVIDE(1),
     .CLKOUT2_DUTY_CYCLE(0.500000),
     .CLKOUT2_PHASE(0.000000),
     .CLKOUT2_USE_FINE_PS("FALSE"),
@@ -171,9 +161,9 @@ module design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz
         .CLKINSTOPPED(NLW_mmcm_adv_inst_CLKINSTOPPED_UNCONNECTED),
         .CLKOUT0(clk_200m_design_1_clk_wiz_1_0),
         .CLKOUT0B(NLW_mmcm_adv_inst_CLKOUT0B_UNCONNECTED),
-        .CLKOUT1(clk_111_design_1_clk_wiz_1_0),
+        .CLKOUT1(clk_100m_design_1_clk_wiz_1_0),
         .CLKOUT1B(NLW_mmcm_adv_inst_CLKOUT1B_UNCONNECTED),
-        .CLKOUT2(gtx_clk_design_1_clk_wiz_1_0),
+        .CLKOUT2(NLW_mmcm_adv_inst_CLKOUT2_UNCONNECTED),
         .CLKOUT2B(NLW_mmcm_adv_inst_CLKOUT2B_UNCONNECTED),
         .CLKOUT3(NLW_mmcm_adv_inst_CLKOUT3_UNCONNECTED),
         .CLKOUT3B(NLW_mmcm_adv_inst_CLKOUT3B_UNCONNECTED),
@@ -193,7 +183,12 @@ module design_1_clk_wiz_1_0_design_1_clk_wiz_1_0_clk_wiz
         .PSEN(1'b0),
         .PSINCDEC(1'b0),
         .PWRDWN(1'b0),
-        .RST(reset));
+        .RST(reset_high));
+  LUT1 #(
+    .INIT(2'h1)) 
+    mmcm_adv_inst_i_1
+       (.I0(resetn),
+        .O(reset_high));
 endmodule
 `ifndef GLBL
 `define GLBL

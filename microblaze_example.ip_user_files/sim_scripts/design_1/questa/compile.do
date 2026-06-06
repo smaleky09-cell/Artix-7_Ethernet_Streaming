@@ -10,7 +10,6 @@ vlib questa_lib/msim/lmb_v10_v3_0_16
 vlib questa_lib/msim/lmb_bram_if_cntlr_v4_0_27
 vlib questa_lib/msim/blk_mem_gen_v8_4_12
 vlib questa_lib/msim/mdm_v3_2_29
-vlib questa_lib/msim/proc_sys_reset_v5_0_17
 vlib questa_lib/msim/generic_baseblocks_v2_1_2
 vlib questa_lib/msim/axi_infrastructure_v1_1_0
 vlib questa_lib/msim/axi_register_slice_v2_1_36
@@ -19,26 +18,13 @@ vlib questa_lib/msim/axi_data_fifo_v2_1_36
 vlib questa_lib/msim/axi_crossbar_v2_1_38
 vlib questa_lib/msim/interrupt_control_v3_1_5
 vlib questa_lib/msim/axi_gpio_v2_0_37
+vlib questa_lib/msim/axi_uartlite_v2_0_39
+vlib questa_lib/msim/axi_intc_v4_1_22
+vlib questa_lib/msim/xlconcat_v2_1_7
+vlib questa_lib/msim/proc_sys_reset_v5_0_17
 vlib questa_lib/msim/axi_protocol_converter_v2_1_37
 vlib questa_lib/msim/axi_clock_converter_v2_1_35
 vlib questa_lib/msim/axi_dwidth_converter_v2_1_37
-vlib questa_lib/msim/axi_uartlite_v2_0_39
-vlib questa_lib/msim/axi_intc_v4_1_22
-vlib questa_lib/msim/axi_datamover_v5_1_37
-vlib questa_lib/msim/axi_sg_v4_1_21
-vlib questa_lib/msim/axi_dma_v7_1_37
-vlib questa_lib/msim/xlconcat_v2_1_7
-vlib questa_lib/msim/axi_ethernet_buffer_v2_0_26
-vlib questa_lib/msim/xbip_utils_v3_0_15
-vlib questa_lib/msim/mult_gen_v12_0_24
-vlib questa_lib/msim/tri_mode_ethernet_mac_v9_0_39
-vlib questa_lib/msim/c_reg_fd_v12_0_11
-vlib questa_lib/msim/c_shift_ram_v12_0_20
-vlib questa_lib/msim/xbip_dsp48_wrapper_v3_0_7
-vlib questa_lib/msim/xbip_pipe_v3_0_11
-vlib questa_lib/msim/c_addsub_v12_0_21
-vlib questa_lib/msim/c_counter_binary_v12_0_22
-vlib questa_lib/msim/util_vector_logic_v2_0_5
 
 vmap xpm questa_lib/msim/xpm
 vmap microblaze_v11_0_16 questa_lib/msim/microblaze_v11_0_16
@@ -49,7 +35,6 @@ vmap lmb_v10_v3_0_16 questa_lib/msim/lmb_v10_v3_0_16
 vmap lmb_bram_if_cntlr_v4_0_27 questa_lib/msim/lmb_bram_if_cntlr_v4_0_27
 vmap blk_mem_gen_v8_4_12 questa_lib/msim/blk_mem_gen_v8_4_12
 vmap mdm_v3_2_29 questa_lib/msim/mdm_v3_2_29
-vmap proc_sys_reset_v5_0_17 questa_lib/msim/proc_sys_reset_v5_0_17
 vmap generic_baseblocks_v2_1_2 questa_lib/msim/generic_baseblocks_v2_1_2
 vmap axi_infrastructure_v1_1_0 questa_lib/msim/axi_infrastructure_v1_1_0
 vmap axi_register_slice_v2_1_36 questa_lib/msim/axi_register_slice_v2_1_36
@@ -58,30 +43,16 @@ vmap axi_data_fifo_v2_1_36 questa_lib/msim/axi_data_fifo_v2_1_36
 vmap axi_crossbar_v2_1_38 questa_lib/msim/axi_crossbar_v2_1_38
 vmap interrupt_control_v3_1_5 questa_lib/msim/interrupt_control_v3_1_5
 vmap axi_gpio_v2_0_37 questa_lib/msim/axi_gpio_v2_0_37
+vmap axi_uartlite_v2_0_39 questa_lib/msim/axi_uartlite_v2_0_39
+vmap axi_intc_v4_1_22 questa_lib/msim/axi_intc_v4_1_22
+vmap xlconcat_v2_1_7 questa_lib/msim/xlconcat_v2_1_7
+vmap proc_sys_reset_v5_0_17 questa_lib/msim/proc_sys_reset_v5_0_17
 vmap axi_protocol_converter_v2_1_37 questa_lib/msim/axi_protocol_converter_v2_1_37
 vmap axi_clock_converter_v2_1_35 questa_lib/msim/axi_clock_converter_v2_1_35
 vmap axi_dwidth_converter_v2_1_37 questa_lib/msim/axi_dwidth_converter_v2_1_37
-vmap axi_uartlite_v2_0_39 questa_lib/msim/axi_uartlite_v2_0_39
-vmap axi_intc_v4_1_22 questa_lib/msim/axi_intc_v4_1_22
-vmap axi_datamover_v5_1_37 questa_lib/msim/axi_datamover_v5_1_37
-vmap axi_sg_v4_1_21 questa_lib/msim/axi_sg_v4_1_21
-vmap axi_dma_v7_1_37 questa_lib/msim/axi_dma_v7_1_37
-vmap xlconcat_v2_1_7 questa_lib/msim/xlconcat_v2_1_7
-vmap axi_ethernet_buffer_v2_0_26 questa_lib/msim/axi_ethernet_buffer_v2_0_26
-vmap xbip_utils_v3_0_15 questa_lib/msim/xbip_utils_v3_0_15
-vmap mult_gen_v12_0_24 questa_lib/msim/mult_gen_v12_0_24
-vmap tri_mode_ethernet_mac_v9_0_39 questa_lib/msim/tri_mode_ethernet_mac_v9_0_39
-vmap c_reg_fd_v12_0_11 questa_lib/msim/c_reg_fd_v12_0_11
-vmap c_shift_ram_v12_0_20 questa_lib/msim/c_shift_ram_v12_0_20
-vmap xbip_dsp48_wrapper_v3_0_7 questa_lib/msim/xbip_dsp48_wrapper_v3_0_7
-vmap xbip_pipe_v3_0_11 questa_lib/msim/xbip_pipe_v3_0_11
-vmap c_addsub_v12_0_21 questa_lib/msim/c_addsub_v12_0_21
-vmap c_counter_binary_v12_0_22 questa_lib/msim/c_counter_binary_v12_0_22
-vmap util_vector_logic_v2_0_5 questa_lib/msim/util_vector_logic_v2_0_5
 
-vlog -work xpm  -incr -mfcu  -sv "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xpm  -incr -mfcu  -sv "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
-"C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv" \
 "C:/AMDDesignTools/2025.2/Vivado/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
 
 vcom -work xpm  -93  \
@@ -116,10 +87,10 @@ vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_dlmb_bram_if_cntlr_0/sim/design_1_dlmb_bram_if_cntlr_0.vhd" \
 "../../../bd/design_1/ip/design_1_ilmb_bram_if_cntlr_0/sim/design_1_ilmb_bram_if_cntlr_0.vhd" \
 
-vlog -work blk_mem_gen_v8_4_12  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work blk_mem_gen_v8_4_12  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/42f3/simulation/blk_mem_gen_v8_4.v" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/design_1/ip/design_1_lmb_bram_0/sim/design_1_lmb_bram_0.v" \
 
 vcom -work mdm_v3_2_29  -93  \
@@ -128,41 +99,35 @@ vcom -work mdm_v3_2_29  -93  \
 vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_mdm_1_0/sim/design_1_mdm_1_0.vhd" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0_clk_wiz.v" \
 "../../../bd/design_1/ip/design_1_clk_wiz_1_0/design_1_clk_wiz_1_0.v" \
 
-vcom -work proc_sys_reset_v5_0_17  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_rst_clk_wiz_1_100M_0/sim/design_1_rst_clk_wiz_1_100M_0.vhd" \
-
-vlog -work generic_baseblocks_v2_1_2  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work generic_baseblocks_v2_1_2  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/0c28/hdl/generic_baseblocks_v2_1_vl_rfs.v" \
 
-vlog -work axi_infrastructure_v1_1_0  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work axi_infrastructure_v1_1_0  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl/axi_infrastructure_v1_1_vl_rfs.v" \
 
-vlog -work axi_register_slice_v2_1_36  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work axi_register_slice_v2_1_36  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/bc4b/hdl/axi_register_slice_v2_1_vl_rfs.v" \
 
-vlog -work fifo_generator_v13_2_14  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work fifo_generator_v13_2_14  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d654/simulation/fifo_generator_vlog_beh.v" \
 
 vcom -work fifo_generator_v13_2_14  -93  \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d654/hdl/fifo_generator_v13_2_rfs.vhd" \
 
-vlog -work fifo_generator_v13_2_14  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work fifo_generator_v13_2_14  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d654/hdl/fifo_generator_v13_2_rfs.v" \
 
-vlog -work axi_data_fifo_v2_1_36  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work axi_data_fifo_v2_1_36  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/fb46/hdl/axi_data_fifo_v2_1_vl_rfs.v" \
 
-vlog -work axi_crossbar_v2_1_38  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work axi_crossbar_v2_1_38  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/f084/hdl/axi_crossbar_v2_1_vl_rfs.v" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/design_1/ip/design_1_axi_interconnect_0_upgraded_ipi_imp_xbar_0/sim/design_1_axi_interconnect_0_upgraded_ipi_imp_xbar_0.v" \
 
 vcom -work interrupt_control_v3_1_5  -93  \
@@ -174,11 +139,11 @@ vcom -work axi_gpio_v2_0_37  -93  \
 vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_axi_gpio_0_0/sim/design_1_axi_gpio_0_0.vhd" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_addr_decode.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_read.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_reg_bank.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_reg.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_reg_bank.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_top.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_ctrl_write.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc.v" \
@@ -187,18 +152,18 @@ vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_b_channel.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_cmd_arbiter.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_cmd_fsm.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_wr_cmd_fsm.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_cmd_translator.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_fifo.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_incr_cmd.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_r_channel.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_simple_fifo.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_fifo.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_w_channel.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_wrap_cmd.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_a_upsizer.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_wr_cmd_fsm.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_axi_mc_w_channel.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_axic_register_slice.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_axi_register_slice.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_axi_upsizer.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_axic_register_slice.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_a_upsizer.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_carry_and.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_carry_latch_and.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/axi/mig_7series_v4_2_ddr_carry_latch_or.v" \
@@ -233,75 +198,49 @@ vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ecc/mig_7series_v4_2_ecc_gen.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ecc/mig_7series_v4_2_ecc_merge_enc.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ecc/mig_7series_v4_2_fi_xor.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ip_top/mig_7series_v4_2_mem_intfc.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ip_top/mig_7series_v4_2_memc_ui_top_axi.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ip_top/mig_7series_v4_2_mem_intfc.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_byte_group_io.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_byte_lane.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_tempmon.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_calib_top.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_skip_calib_tap.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_if_post_fifo.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_mc_phy_wrapper.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_of_pre_fifo.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_4lanes.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ck_addr_cmd_delay.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_init.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_dqs_found_cal.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_dqs_found_cal_hr.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_init.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_cntlr.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_data.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_edge.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_lim.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_mux.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_po_cntlr.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_samp.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_oclkdelay_cal.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_prbs_rdlvl.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_rdlvl.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_tempmon.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_top.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrcal.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrlvl.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_wrlvl_off_delay.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_prbs_gen.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_lim.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_top.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_mux.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_data.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_samp.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_edge.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_cntlr.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_phy_ocd_po_cntlr.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_ddr_skip_calib_tap.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_cc.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_edge_store.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_meta.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_pd.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_tap_base.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_meta.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_edge_store.v" \
-"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_cc.v" \
+"../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/phy/mig_7series_v4_2_poc_top.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ui/mig_7series_v4_2_ui_cmd.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ui/mig_7series_v4_2_ui_rd_data.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ui/mig_7series_v4_2_ui_top.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/ui/mig_7series_v4_2_ui_wr_data.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/design_1_mig_7series_1_0_mig_sim.v" \
 "../../../bd/design_1/ip/design_1_mig_7series_1_0/design_1_mig_7series_1_0/user_design/rtl/design_1_mig_7series_1_0.v" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_rst_mig_7series_1_83M_0/sim/design_1_rst_mig_7series_1_83M_0.vhd" \
-
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_upgraded_ipi_imp_xbar_0/sim/design_1_axi_interconnect_1_upgraded_ipi_imp_xbar_0.v" \
-
-vlog -work axi_protocol_converter_v2_1_37  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v" \
-
-vlog -work axi_clock_converter_v2_1_35  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/e059/hdl/axi_clock_converter_v2_1_vl_rfs.v" \
-
-vlog -work axi_dwidth_converter_v2_1_37  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vl_rfs.v" \
-
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_0/sim/design_1_axi_interconnect_1_imp_auto_us_0.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_1/sim/design_1_axi_interconnect_1_imp_auto_us_1.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_2/sim/design_1_axi_interconnect_1_imp_auto_us_2.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_3/sim/design_1_axi_interconnect_1_imp_auto_us_3.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_4/sim/design_1_axi_interconnect_1_imp_auto_us_4.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_5/sim/design_1_axi_interconnect_1_imp_auto_us_5.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_6/sim/design_1_axi_interconnect_1_imp_auto_us_6.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_us_7/sim/design_1_axi_interconnect_1_imp_auto_us_7.v" \
-"../../../bd/design_1/ip/design_1_axi_interconnect_1_imp_auto_cc_0/sim/design_1_axi_interconnect_1_imp_auto_cc_0.v" \
 
 vcom -work axi_uartlite_v2_0_39  -93  \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/eab1/hdl/axi_uartlite_v2_0_vh_rfs.vhd" \
@@ -315,95 +254,37 @@ vcom -work axi_intc_v4_1_22  -93  \
 vcom -work xil_defaultlib  -93  \
 "../../../bd/design_1/ip/design_1_axi_intc_0_0/sim/design_1_axi_intc_0_0.vhd" \
 
-vcom -work axi_datamover_v5_1_37  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d44a/hdl/axi_datamover_v5_1_vh_rfs.vhd" \
-
-vcom -work axi_sg_v4_1_21  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/b193/hdl/axi_sg_v4_1_rfs.vhd" \
-
-vcom -work axi_dma_v7_1_37  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/7f6a/hdl/axi_dma_v7_1_vh_rfs.vhd" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_dma_3/sim/design_1_axi_ethernet_0_dma_3.vhd" \
-"../../../bd/design_1/ip/design_1_rst_clk_wiz_1_200M_1/sim/design_1_rst_clk_wiz_1_200M_1.vhd" \
-
-vlog -work xlconcat_v2_1_7  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xlconcat_v2_1_7  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/9c1a/hdl/xlconcat_v2_1_vl_rfs.v" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
 "../../../bd/design_1/ip/design_1_xlconcat_0_0/sim/design_1_xlconcat_0_0.v" \
 
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_motor_0_dma_0/sim/design_1_axi_motor_0_dma_0.vhd" \
-
-vcom -work axi_ethernet_buffer_v2_0_26  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/3cac/hdl/axi_ethernet_buffer_v2_0_rfs.vhd" \
+vcom -work proc_sys_reset_v5_0_17  -93  \
+"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_vh_rfs.vhd" \
 
 vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_0/sim/bd_531a_eth_buf_0.vhd" \
+"../../../bd/design_1/ip/design_1_rst_mig_7series_1_100M_1/sim/design_1_rst_mig_7series_1_100M_1.vhd" \
+"../../../bd/design_1/ip/design_1_util_ds_buf_0_0/util_ds_buf.vhd" \
+"../../../bd/design_1/ip/design_1_util_ds_buf_0_0/sim/design_1_util_ds_buf_0_0.vhd" \
+"../../../bd/design_1/ip/design_1_proc_sys_reset_0_1/sim/design_1_proc_sys_reset_0_1.vhd" \
 
-vcom -work xbip_utils_v3_0_15  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/fb6f/hdl/xbip_utils_v3_0_vh_rfs.vhd" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../bd/design_1/ip/design_1_axi_interconnect_0_imp_xbar_0/sim/design_1_axi_interconnect_0_imp_xbar_0.v" \
 
-vcom -work mult_gen_v12_0_24  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/6d7a/hdl/mult_gen_v12_0_vh_rfs.vhd" \
+vlog -work axi_protocol_converter_v2_1_37  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/d98a/hdl/axi_protocol_converter_v2_1_vl_rfs.v" \
 
-vlog -work tri_mode_ethernet_mac_v9_0_39  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/603d/hdl/tri_mode_ethernet_mac_v9_0_rfs.v" \
+vlog -work axi_clock_converter_v2_1_35  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/e059/hdl/axi_clock_converter_v2_1_vl_rfs.v" \
 
-vcom -work tri_mode_ethernet_mac_v9_0_39  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/603d/hdl/tri_mode_ethernet_mac_v9_0_rfs.vhd" \
+vlog -work axi_dwidth_converter_v2_1_37  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/21f8/hdl/axi_dwidth_converter_v2_1_vl_rfs.v" \
 
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/common/bd_531a_mac_0_block_reset_sync.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/common/bd_531a_mac_0_block_sync_block.v" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_axi4_lite_ipif_top.vhd" \
-
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_axi4_lite_ipif_wrapper.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_clk_en_gen.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/physical/bd_531a_mac_0_rgmii_v2_0_if.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/statistics/bd_531a_mac_0_vector_decode.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_block.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_support.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_support_clocking.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0_support_resets.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_1/synth/bd_531a_mac_0.v" \
-
-vcom -work c_reg_fd_v12_0_11  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/0ff7/hdl/c_reg_fd_v12_0_vh_rfs.vhd" \
-
-vcom -work c_shift_ram_v12_0_20  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/89b5/hdl/c_shift_ram_v12_0_vh_rfs.vhd" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_2/sim/bd_531a_c_shift_ram_0_0.vhd" \
-
-vcom -work xbip_dsp48_wrapper_v3_0_7  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/9bc6/hdl/xbip_dsp48_wrapper_v3_0_vh_rfs.vhd" \
-
-vcom -work xbip_pipe_v3_0_11  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/6a79/hdl/xbip_pipe_v3_0_vh_rfs.vhd" \
-
-vcom -work c_addsub_v12_0_21  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ed70/hdl/c_addsub_v12_0_vh_rfs.vhd" \
-
-vcom -work c_counter_binary_v12_0_22  -93  \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/782b/hdl/c_counter_binary_v12_0_vh_rfs.vhd" \
-
-vcom -work xil_defaultlib  -93  \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_3/sim/bd_531a_c_counter_binary_0_0.vhd" \
-
-vlog -work util_vector_logic_v2_0_5  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/e056/hdl/util_vector_logic_v2_0_vl_rfs.v" \
-
-vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/ip/ip_5/sim/bd_531a_util_vector_logic_0_0.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/bd_0/sim/bd_531a.v" \
-"../../../bd/design_1/ip/design_1_axi_ethernet_0_2/sim/design_1_axi_ethernet_0_2.v" \
+vlog -work xil_defaultlib  -incr -mfcu  "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/a415" "+incdir+../../../../microblaze_example.gen/sources_1/bd/design_1/ipshared/ec67/hdl" "+incdir+../../../../../../../../../AMDDesignTools/2025.2/Vivado/data/rsb/busdef" \
+"../../../bd/design_1/ip/design_1_ddr_interconnect_0_imp_auto_us_df_0/sim/design_1_ddr_interconnect_0_imp_auto_us_df_0.v" \
+"../../../bd/design_1/ip/design_1_ddr_interconnect_0_imp_auto_us_df_1/sim/design_1_ddr_interconnect_0_imp_auto_us_df_1.v" \
+"../../../bd/design_1/ip/design_1_ddr_interconnect_0_imp_auto_cc_0/sim/design_1_ddr_interconnect_0_imp_auto_cc_0.v" \
 "../../../bd/design_1/sim/design_1.v" \
 
 vlog -work xil_defaultlib \
